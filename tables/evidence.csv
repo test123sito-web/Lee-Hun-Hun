@@ -1,0 +1,3 @@
+ID,Claim,Evidence,Source,Captured,Status,Where used
+E-001,Prova,"Press Ctrl+Win+G with nothing selected. Click a file, then Open. It should open in Notepad.",https://claude.ai/chat/86e4eb14-7262-3aef-b22a-3c3441600752,2026-12-27,unverified,
+E-002,Questions for real,Full Name	Role	Department	Location	Status 101	Maya Patel	Senior Product Designer	Design	London	Active 102	Liam O'Connor	Backend Engineer	Engineering	Dublin	Active 103	Sofia Rossi	Growth Analyst	Marketing	Milan	On Leave 104	David Chen	Operations Manager	Operations	Manchester	Active 105	Hannah Kim	Customer Success Lead	Support	Remote (UK)	Pending,https://gemini.google.com/app/ac44668ff37c2f24,2026-12-27,unverified,
