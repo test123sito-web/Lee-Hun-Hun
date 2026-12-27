@@ -65,3 +65,152 @@ WARNING: One or more headers were not specified. Default names starting with "H"
 Synced table copy in Interview preparation pack (older copy 24 Dec).md
 Synced table copy in Interview preparation pack.md
 -- Building index
+-- git add
+warning: in the working copy of 'push.log', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Action plan and deliverables roadmap.md', LF will be replaced by CRLF the next time Git
+ touches it
+warning: in the working copy of 'Capture methods table.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Gemini questions Group A behavioural.md', LF will be replaced by CRLF the next time Git
+ touches it
+warning: in the working copy of 'HR transcript (raw).md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Historical questions against history.md', LF will be replaced by CRLF the next time Git
+ touches it
+warning: in the working copy of 'How I spent last weeks.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Interview data planning.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Interview preparation draft 1.md', LF will be replaced by CRLF the next time Git touche
+s it
+warning: in the working copy of 'Interview preparation draft 2.md', LF will be replaced by CRLF the next time Git touche
+s it
+warning: in the working copy of 'Interview preparation pack (older copy 24 Dec).md', LF will be replaced by CRLF the nex
+t time Git touches it
+warning: in the working copy of 'Interview preparation pack.md', LF will be replaced by CRLF the next time Git touches i
+t
+warning: in the working copy of 'LHH goals and planning.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Mock-up answers (questions doc).md', LF will be replaced by CRLF the next time Git touc
+hes it
+warning: in the working copy of 'Perplexity questions motivation and fit.md', LF will be replaced by CRLF the next time
+Git touches it
+warning: in the working copy of 'Proposition ideas.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Recap 21 December.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Recap 24 December.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Research.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'Sandbox - Sheet54.csv', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '_old/HR transcript in topic recap (2026-12-17 1315).md', LF will be replaced by CRLF th
+e next time Git touches it
+
+-- git commit
+[main a7d5288] update 2026-12-27 22:44
+ 82 files changed, 11788 insertions(+), 301 deletions(-)
+ create mode 100644 .gitignore
+ create mode 100644 Action plan and deliverables roadmap.md
+ create mode 100644 Capture methods table.md
+ create mode 100644 Gemini questions Group A behavioural.md
+ create mode 100644 HR transcript (raw).md
+ create mode 100644 Historical questions against history.md
+ create mode 100644 How I spent last weeks.md
+ create mode 100644 Interview data planning.md
+ create mode 100644 Interview preparation draft 1.md
+ create mode 100644 Interview preparation draft 2.md
+ create mode 100644 Interview preparation pack (older copy 24 Dec).md
+ create mode 100644 Interview preparation pack.md
+ create mode 100644 LHH goals and planning.md
+ create mode 100644 Mock-up answers (questions doc).md
+ create mode 100644 New Text Document.txt
+ create mode 100644 Perplexity questions motivation and fit.md
+ create mode 100644 Proposition ideas.md
+ delete mode 100644 QS.md
+ create mode 100644 Recap 21 December.md
+ create mode 100644 Recap 24 December.md
+ create mode 100644 Research.md
+ create mode 100644 Sandbox - Sheet54.csv
+ create mode 100644 Sandbox - Sheet54.tsv
+ delete mode 100644 T1.md
+ delete mode 100644 T2.md
+ create mode 100644 _import-report.md
+ create mode 100644 _old/HR transcript in topic recap (2026-12-17 1315).md
+ create mode 100644 build-reader.ps1
+ create mode 100644 sync-tables.ps1
+ create mode 100644 tables/Action plan and deliverables roadmap-table-01.csv
+ create mode 100644 tables/Action plan and deliverables roadmap-table-02.csv
+ create mode 100644 tables/Capture methods table-table-01.csv
+ create mode 100644 tables/Historical questions against history-table-01.csv
+ create mode 100644 tables/Historical questions against history-table-02.csv
+ create mode 100644 tables/Historical questions against history-table-03.csv
+ create mode 100644 tables/Historical questions against history-table-04.csv
+ create mode 100644 tables/Interview data planning-table-01.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-01.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-02.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-03.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-04.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-05.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-06.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-07.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-08.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-09.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-10.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-11.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-12.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-13.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-14.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-15.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-16.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-17.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-18.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-19.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-20.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-21.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-22.csv
+ create mode 100644 tables/Interview preparation pack (older copy 24 Dec)-table-23.csv
+ create mode 100644 tables/Interview preparation pack-table-01.csv
+ create mode 100644 tables/Interview preparation pack-table-02.csv
+ create mode 100644 tables/Interview preparation pack-table-03.csv
+ create mode 100644 tables/Interview preparation pack-table-04.csv
+ create mode 100644 tables/Interview preparation pack-table-05.csv
+ create mode 100644 tables/Interview preparation pack-table-06.csv
+ create mode 100644 tables/Interview preparation pack-table-07.csv
+ create mode 100644 tables/Perplexity questions motivation and fit-table-01.csv
+ create mode 100644 tables/Perplexity questions motivation and fit-table-02.csv
+ create mode 100644 tables/Perplexity questions motivation and fit-table-03.csv
+ create mode 100644 tables/Perplexity questions motivation and fit-table-04.csv
+ create mode 100644 tables/Perplexity questions motivation and fit-table-05.csv
+ create mode 100644 tables/Perplexity questions motivation and fit-table-06.csv
+ create mode 100644 tables/Perplexity questions motivation and fit-table-07.csv
+ create mode 100644 tables/Perplexity questions motivation and fit-table-08.csv
+ create mode 100644 tables/Perplexity questions motivation and fit-table-09.csv
+ create mode 100644 tables/Proposition ideas-table-01.csv
+-- git push
+Enumerating objects: 90, done.
+Counting objects: 100% (90/90), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (81/81), done.
+Writing objects: 100% (83/83), 201.02 KiB | 1.18 MiB/s, done.
+Total 83 (delta 10), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (10/10), completed with 3 local objects.
+To https://github.com/test123sito-web/Lee-Hun-Hun.git
+   10b4b89..a7d5288  main -> main
+**********************
+Windows PowerShell transcript end
+End time: 20261227224501
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261227225540
+Username: LAPTOP-KTT1KVE3\ax_jo
+RunAs User: LAPTOP-KTT1KVE3\ax_jo
+Configuration Name: 
+Machine: LAPTOP-KTT1KVE3 (Microsoft Windows NT 10.0.26300.0)
+Host Application: powershell -NoProfile -ExecutionPolicy Bypass -File C:\Interview\notes\push.ps1
+Process ID: 22468
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+== Push started 2026-12-27 22:55:40
+-- Refreshing table copies
+WARNING: One or more headers were not specified. Default names starting with "H" have been used in place of any missing headers.
+-- Building index

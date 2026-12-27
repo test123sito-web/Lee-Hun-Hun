@@ -34,4 +34,6 @@ try {
     Write-Host "ERROR: $($_.Exception.Message)"
 }
 Stop-Transcript | Out-Null
-Set-Content -LiteralPath $status -Value $(if ($ok) { "OK" } else { "FAIL" }) -Encoding ASCII
+$tmp = Join-Path $dir "push.status.tmp"
+Set-Content -LiteralPath $tmp -Value $(if ($ok) { "OK" } else { "FAIL" }) -Encoding ASCII
+Move-Item -LiteralPath $tmp -Destination $status -Force

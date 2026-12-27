@@ -1,6 +1,35 @@
 ﻿# Project index
 
-Generated 2026-12-27 22:44. Each file has a GitHub link (for reading in a browser) and a raw link (for AI tools). Tables are in the tables folder as CSV files.
+Generated 2026-12-27 22:55. Each file has a GitHub link (for reading in a browser) and a raw link (for AI tools). Tables are in the tables folder as CSV files.
+
+## .gitignore
+
+- Last changed: 2026-12-27 22:55
+- Lines: 4
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/.gitignore
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/.gitignore
+
+## push.ps1
+
+- Last changed: 2026-12-27 22:52
+- Lines: 39
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.ps1
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.ps1
+
+## push.log
+
+- Last changed: 2026-12-27 22:45
+- Lines: 216
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.log
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.log
+
+## INDEX.md
+
+- Title: Project index
+- Last changed: 2026-12-27 22:44
+- Lines: 669
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/INDEX.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/INDEX.md
 
 ## Interview preparation pack.md
 
@@ -17,13 +46,6 @@ Generated 2026-12-27 22:44. Each file has a GitHub link (for reading in a browse
 - Lines: 742
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Interview%20preparation%20pack%20(older%20copy%2024%20Dec).md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Interview%20preparation%20pack%20(older%20copy%2024%20Dec).md
-
-## .gitignore
-
-- Last changed: 2026-12-27 22:39
-- Lines: 1
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/.gitignore
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/.gitignore
 
 ## _reader.html
 
@@ -431,27 +453,12 @@ Generated 2026-12-27 22:44. Each file has a GitHub link (for reading in a browse
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/tables/Capture%20methods%20table-table-01.csv
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/tables/Capture%20methods%20table-table-01.csv
 
-## Sandbox - Sheet54.csv
-
-- Table: 5 columns, 5131 rows
-- Last changed: 2026-12-27 22:28
-- Lines: 5132
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Sandbox%20-%20Sheet54.csv
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Sandbox%20-%20Sheet54.csv
-
 ## build-reader.ps1
 
 - Last changed: 2026-12-27 22:18
 - Lines: 71
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/build-reader.ps1
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/build-reader.ps1
-
-## Sandbox - Sheet54.tsv
-
-- Last changed: 2026-12-27 21:55
-- Lines: 368
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Sandbox%20-%20Sheet54.tsv
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Sandbox%20-%20Sheet54.tsv
 
 ## table.html
 
@@ -467,34 +474,12 @@ Generated 2026-12-27 22:44. Each file has a GitHub link (for reading in a browse
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/make-index.ps1
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/make-index.ps1
 
-## push.ps1
-
-- Last changed: 2026-12-27 21:35
-- Lines: 37
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.ps1
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.ps1
-
 ## sync-tables.ps1
 
 - Last changed: 2026-12-27 21:35
 - Lines: 45
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/sync-tables.ps1
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/sync-tables.ps1
-
-## push.log
-
-- Last changed: 2026-12-27 21:09
-- Lines: 67
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.log
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.log
-
-## INDEX.md
-
-- Title: Project index
-- Last changed: 2026-12-27 21:09
-- Lines: 69
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/INDEX.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/INDEX.md
 
 ## tables/evidence.csv
 
@@ -626,14 +611,6 @@ Generated 2026-12-27 22:44. Each file has a GitHub link (for reading in a browse
 - Lines: 19
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Research.md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Research.md
-
-## _old/HR transcript in topic recap (2026-12-17 1315).md
-
-- Title: HR transcript in topic recap
-- Last changed: 2026-12-17 13:15
-- Lines: 99
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/_old/HR%20transcript%20in%20topic%20recap%20(2026-12-17%201315).md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/_old/HR%20transcript%20in%20topic%20recap%20(2026-12-17%201315).md
 
 ## HR transcript (raw).md
 
