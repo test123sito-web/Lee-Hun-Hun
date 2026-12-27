@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Evidence table</title>
+<title>Table editor</title>
 <style>
   body { font-family: "Segoe UI", sans-serif; margin: 12px; font-size: 14px; }
   button { padding: 6px 10px; margin-right: 6px; }
@@ -21,21 +21,23 @@
 <button id="delBtn">Delete selected</button>
 <button id="copyBtn">Copy CSV</button>
 <input type="file" id="fileIn" accept=".csv" style="display:none">
-<span id="msg">Click Open CSV and choose evidence.csv, or New to start a new file.</span>
+<span id="msg">Click Open CSV and choose a file from the tables folder, or New to start a new table.</span>
 <table>
   <thead><tr id="head"></tr></thead>
   <tbody id="body"></tbody>
 </table>
 
 <script>
-const COLS = ["ID", "Claim", "Evidence", "Source", "Captured", "Status", "Where used"];
+const DEFAULT_COLS = ["ID", "Claim", "Evidence", "Source", "Captured", "Status", "Where used"];
 
+let head = DEFAULT_COLS.slice();
 let rows = [];
 let selected = -1;
 let dirty = false;
 
 const $ = id => document.getElementById(id);
 const msg = t => $("msg").textContent = t;
+const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 function parseCSV(text) {
   const out = [];
@@ -64,34 +66,27 @@ function quote(v) {
 
 function fromCSV(text) {
   const data = parseCSV(text);
-  const head = data.length ? data.shift() : COLS;
-  rows = data.map(r => {
-    const o = {};
-    COLS.forEach(c => {
-      const i = head.indexOf(c);
-      o[c] = i >= 0 ? (r[i] ?? "") : "";
-    });
-    return o;
-  });
+  head = data.length ? data.shift().map(h => h.trim()) : DEFAULT_COLS.slice();
+  rows = data.map(r => head.map((_, i) => r[i] ?? ""));
 }
 
 function toCSV() {
-  const lines = [COLS.join(",")];
-  rows.forEach(r => lines.push(COLS.map(c => quote(r[c])).join(",")));
+  const lines = [head.map(quote).join(",")];
+  rows.forEach(r => lines.push(r.map(quote).join(",")));
   return lines.join("\r\n") + "\r\n";
 }
 
 function render() {
-  $("head").innerHTML = COLS.map(c => `<th>${c}</th>`).join("");
+  $("head").innerHTML = head.map(c => `<th>${esc(c)}</th>`).join("");
   $("body").innerHTML = "";
   rows.forEach((r, i) => {
     const tr = document.createElement("tr");
     if (i === selected) tr.className = "sel";
-    COLS.forEach(c => {
+    head.forEach((_, j) => {
       const td = document.createElement("td");
       const inp = document.createElement("input");
-      inp.value = r[c];
-      inp.addEventListener("input", () => { r[c] = inp.value; dirty = true; });
+      inp.value = r[j];
+      inp.addEventListener("input", () => { r[j] = inp.value; dirty = true; });
       inp.addEventListener("focus", () => select(i));
       td.appendChild(inp);
       tr.appendChild(td);
@@ -106,21 +101,28 @@ function select(i) {
 }
 
 function nextId() {
+  const idx = head.indexOf("ID");
   let n = 0;
   rows.forEach(r => {
-    const m = /^E-(\d+)$/.exec(r.ID);
+    const m = /^E-(\d+)$/.exec(r[idx] || "");
     if (m) n = Math.max(n, Number(m[1]));
   });
   return "E-" + String(n + 1).padStart(3, "0");
 }
 
 function addRow() {
-  const today = new Date().toISOString().slice(0, 10);
-  rows.push({ ID: nextId(), Claim: "", Evidence: "", Source: "", Captured: today, Status: "unverified", "Where used": "" });
+  const r = head.map(() => "");
+  const isEvidence = head.includes("Claim");
+  if (isEvidence) {
+    r[head.indexOf("ID")] = nextId();
+    r[head.indexOf("Captured")] = new Date().toISOString().slice(0, 10);
+    r[head.indexOf("Status")] = "unverified";
+  }
+  rows.push(r);
   dirty = true;
   select(rows.length - 1);
   render();
-  $("body").lastElementChild.children[1].firstChild.focus();
+  $("body").lastElementChild.querySelector("input").focus();
 }
 
 function delRow() {
@@ -142,14 +144,14 @@ $("fileIn").addEventListener("change", async e => {
   if (!file) return;
   fromCSV(await file.text());
   selected = -1; dirty = false; render();
-  msg("Opened " + file.name + " (" + rows.length + " rows)");
+  msg("Opened " + file.name + " (" + rows.length + " rows, " + head.length + " columns)");
   e.target.value = "";
 });
 
 function newFile() {
-  if (dirty && !confirm("Discard unsaved changes and start a new file?")) return;
-  rows = []; selected = -1; dirty = true; render();
-  msg("New file. Add rows, then Copy CSV and press Ctrl+Alt+Shift+N.");
+  if (dirty && !confirm("Discard unsaved changes and start a new table?")) return;
+  head = DEFAULT_COLS.slice(); rows = []; selected = -1; dirty = true; render();
+  msg("New table. Add rows, then Copy CSV and press Ctrl+Alt+Shift+N.");
 }
 
 function copyCSV() {
@@ -161,7 +163,7 @@ function copyCSV() {
   ta.remove();
   if (ok) {
     dirty = false;
-    msg("Copied. Press Ctrl+Alt+Shift+N in any app to save evidence.csv.");
+    msg("Copied. Press Ctrl+Alt+Shift+N, choose the file, and press Enter.");
   } else {
     msg("Copy failed. Try again.");
   }

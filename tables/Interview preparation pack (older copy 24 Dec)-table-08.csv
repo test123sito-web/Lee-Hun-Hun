@@ -1,0 +1,8 @@
+Relationship,Type,Likely contribution
+Head of Innovation Lab (Elena),Direct line,"Sets priorities, gates, commercial case"
+Head of AI Products,Dotted line,"AI architecture, quality, technical standards, Career Studio alignment"
+AI-Native Senior Product Designer,Core partner,"Interaction design, prototypes, testing. Lead owns problem and model"
+Development partner,External,Builds prototypes and MVP
+Coaches,Expert input,Human layer in pilots; quality and judgement
+Delivery teams,Operational,Run live pilots; later scaled service
+"Research, marketing, engineering",Cross-functional,"Evidence, positioning, feasibility"

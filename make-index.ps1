@@ -12,6 +12,7 @@ $files = Get-ChildItem -LiteralPath $dir -File -Recurse |
         $skipNames -notcontains $_.Name -and
         -not $_.Name.StartsWith("_") -and
         $_.FullName -notlike "*\.git\*"
+        $_.Extension -ne ".ps1"
     } |
     Sort-Object LastWriteTime -Descending
 

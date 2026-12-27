@@ -1,0 +1,24 @@
+Task,Why now,Urgency,Importance,Effort,Desire
+"Daily mock, then log the weakest dimension",Log weaknesses after each simulation; the next one must test them,1,1,s,2
+AI1: define the AI experience the role requires,Unlocks AI2; AI is where you are weakest,1,1,m,-1
+Find the technical lead,See what you will be asked about AI,1,1,xs,2
+Check your history for teardown questions,Estimate how likely a teardown is,1,1,xs,2
+Review the deliverable state,See what is missing,1,1,m,-2
+Start AI2: deep dive on what you built with AI,"Biggest weakness: your role, limits and results",1,1,l,0
+Check BUS and Game frameworks,If she asks what you would do in a teardown,3,2,xs,2
+Verify the NIRBUY evidence register,"Positioning; LHH figures are done, NIRBUY figures are not",2,1,m,1
+90-second introduction,Elena hears it first; needs daily rehearsal,2,1,m,1
+"Satisficing (""good enough"" over perfection)",Know what Elena likes,2,3,xs,1
+Top questions to ask the LHH PM,Use the reorganisation and EZRA Loop as context,1,2,s,-1
+Integrate investor pack points into answers,Factsheet and Q3 checked; integrate into answers,2,2,s,-1
+NTH: watch PM 0-1 interview video,Shows the likely real block,1,2,s,0
+NTH: watch PM content on how to ask questions,Include questions naturally,3,2,s,0
+"An1: AI filters irrelevant PM questions from the history DB, then sorts by priority",Start practising on real questions,1,1,xs,2
+"An2: ask the same AIs for 10 more questions, then check for gaps",Start practising on real questions,1,1,s,2
+Finalise the questions for Elena,Needed for the Karen Burpeer conversation,1,1,s,0
+Verify competitor and market,Named competitors done; market sizing is nice to have,2,2,s,0
+Look at Career Studio,Understand the platform,2,1,s,0
+Look at the early-career video or post,Insights from a precedent role,2,2,s,0
+Practise a product teardown,EZRA Loop is a strong candidate,2,2,s,0
+"A3: STAR story review, after questions are final; add resilience and transparency",Portfolio for every scenario,2,1,l,-1
+Nice to have (one consolidated item): remaining unverified LHH claims,"Q3 euro revenue and EBITA; recruitment move date; 2,300 consultants; Smart Jobs; Teal, Jobscan, Final Round AI; US layoff forecast",3,3,s,0

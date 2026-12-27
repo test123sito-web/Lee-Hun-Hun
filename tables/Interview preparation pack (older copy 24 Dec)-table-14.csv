@@ -1,0 +1,8 @@
+Experience,Status,Wording to use
+"AI-assisted product management (research, PRDs, workflows)",Supported,"""I use AI across product discovery and delivery"""
+AI-enabled research synthesis (NIRBUY),Supported,"""I used generative AI to synthesise interview and pilot data"""
+AI-enabled workflow and supplier service,"Supported, detail needed",Describe the role and result once confirmed
+Gemini API integration,Partial,Only describe what you personally built
+AI product ownership (production),Not established,Do not claim. Say what you would do to build it
+AI evaluation and monitoring,Not established,Describe the evaluation approach you would use
+AI guardrails and governance- 🟨 How do i include guardrails in ai development?,Not established,Describe the guardrails you would include

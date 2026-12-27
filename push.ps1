@@ -7,6 +7,9 @@ $ok = $true
 try {
     Write-Host "== Push started $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')"
 
+    Write-Host "-- Refreshing table copies"
+    & "$dir\sync-tables.ps1"
+
     Write-Host "-- Building index"
     & "$dir\make-index.ps1"
 

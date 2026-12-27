@@ -1,0 +1,6 @@
+Question,Intent,Strong answer signals
+How would you price a lower-cost AI-led outplacement offer?,Tests commercial thinking.,"Buyer logic, value metrics, price tests, cost-to-serve and margin."
+How did you test willingness to pay before?,Tests method and honesty.,"Test design, sample, result, caveats."
+What would a paid pilot look like here?,Tests practical design.,"Who pays, duration, success thresholds, stop rules."
+How do you avoid cannibalising premium services?,Tests strategic awareness.,"Segment fences, positioning, monitoring and rollback triggers."
+What cost-to-serve data would you need?,Tests unit economics.,"Coach time, inference cost, support, acquisition."
