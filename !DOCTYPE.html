@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Evidence table</title>
+<style>
+  body { font-family: "Segoe UI", sans-serif; margin: 12px; font-size: 14px; }
+  button { padding: 6px 10px; margin-right: 6px; }
+  table { border-collapse: collapse; width: 100%; margin-top: 10px; }
+  th, td { border: 1px solid #bbb; padding: 0; }
+  th { background: #eee; text-align: left; padding: 4px; }
+  td input { width: 100%; box-sizing: border-box; border: none; padding: 4px; font: inherit; background: transparent; }
+  tr.sel td { background: #fff3c4; }
+  #msg { margin-left: 10px; color: #333; }
+</style>
+</head>
+<body>
+<button id="newBtn">New</button>
+<button id="openBtn">Open CSV</button>
+<button id="addBtn">Add row</button>
+<button id="delBtn">Delete selected</button>
+<button id="copyBtn">Copy CSV</button>
+<input type="file" id="fileIn" accept=".csv" style="display:none">
+<span id="msg">Click Open CSV and choose evidence.csv, or New to start a new file.</span>
+<table>
+  <thead><tr id="head"></tr></thead>
+  <tbody id="body"></tbody>
+</table>
+
+<script>
+const COLS = ["ID", "Claim", "Evidence", "Source", "Captured", "Status", "Where used"];
+
+let rows = [];
+let selected = -1;
+let dirty = false;
+
+const $ = id => document.getElementById(id);
+const msg = t => $("msg").textContent = t;
+
+function parseCSV(text) {
+  const out = [];
+  let row = [], cell = "", quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (quoted) {
+      if (c === '"') {
+        if (text[i + 1] === '"') { cell += '"'; i++; } else quoted = false;
+      } else cell += c;
+    } else if (c === '"') quoted = true;
+    else if (c === ",") { row.push(cell); cell = ""; }
+    else if (c === "\n" || c === "\r") {
+      if (c === "\r" && text[i + 1] === "\n") i++;
+      row.push(cell); out.push(row); row = []; cell = "";
+    } else cell += c;
+  }
+  if (cell !== "" || row.length) { row.push(cell); out.push(row); }
+  return out.filter(r => r.some(x => x !== ""));
+}
+
+function quote(v) {
+  v = String(v ?? "");
+  return /[",\r\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
+}
+
+function fromCSV(text) {
+  const data = parseCSV(text);
+  const head = data.length ? data.shift() : COLS;
+  rows = data.map(r => {
+    const o = {};
+    COLS.forEach(c => {
+      const i = head.indexOf(c);
+      o[c] = i >= 0 ? (r[i] ?? "") : "";
+    });
+    return o;
+  });
+}
+
+function toCSV() {
+  const lines = [COLS.join(",")];
+  rows.forEach(r => lines.push(COLS.map(c => quote(r[c])).join(",")));
+  return lines.join("\r\n") + "\r\n";
+}
+
+function render() {
+  $("head").innerHTML = COLS.map(c => `<th>${c}</th>`).join("");
+  $("body").innerHTML = "";
+  rows.forEach((r, i) => {
+    const tr = document.createElement("tr");
+    if (i === selected) tr.className = "sel";
+    COLS.forEach(c => {
+      const td = document.createElement("td");
+      const inp = document.createElement("input");
+      inp.value = r[c];
+      inp.addEventListener("input", () => { r[c] = inp.value; dirty = true; });
+      inp.addEventListener("focus", () => select(i));
+      td.appendChild(inp);
+      tr.appendChild(td);
+    });
+    $("body").appendChild(tr);
+  });
+}
+
+function select(i) {
+  selected = i;
+  [...$("body").children].forEach((tr, k) => tr.className = k === i ? "sel" : "");
+}
+
+function nextId() {
+  let n = 0;
+  rows.forEach(r => {
+    const m = /^E-(\d+)$/.exec(r.ID);
+    if (m) n = Math.max(n, Number(m[1]));
+  });
+  return "E-" + String(n + 1).padStart(3, "0");
+}
+
+function addRow() {
+  const today = new Date().toISOString().slice(0, 10);
+  rows.push({ ID: nextId(), Claim: "", Evidence: "", Source: "", Captured: today, Status: "unverified", "Where used": "" });
+  dirty = true;
+  select(rows.length - 1);
+  render();
+  $("body").lastElementChild.children[1].firstChild.focus();
+}
+
+function delRow() {
+  if (selected < 0 || !rows[selected]) return msg("Click a row first.");
+  if (!confirm("Delete this row?")) return;
+  rows.splice(selected, 1);
+  selected = -1;
+  dirty = true;
+  render();
+}
+
+function openFile() {
+  if (dirty && !confirm("Discard unsaved changes and open another file?")) return;
+  $("fileIn").click();
+}
+
+$("fileIn").addEventListener("change", async e => {
+  const file = e.target.files[0];
+  if (!file) return;
+  fromCSV(await file.text());
+  selected = -1; dirty = false; render();
+  msg("Opened " + file.name + " (" + rows.length + " rows)");
+  e.target.value = "";
+});
+
+function newFile() {
+  if (dirty && !confirm("Discard unsaved changes and start a new file?")) return;
+  rows = []; selected = -1; dirty = true; render();
+  msg("New file. Add rows, then Copy CSV and press Ctrl+Alt+Shift+N.");
+}
+
+function copyCSV() {
+  const ta = document.createElement("textarea");
+  ta.value = toCSV();
+  document.body.appendChild(ta);
+  ta.select();
+  const ok = document.execCommand("copy");
+  ta.remove();
+  if (ok) {
+    dirty = false;
+    msg("Copied. Press Ctrl+Alt+Shift+N in any app to save evidence.csv.");
+  } else {
+    msg("Copy failed. Try again.");
+  }
+}
+
+$("newBtn").onclick = newFile;
+$("openBtn").onclick = openFile;
+$("addBtn").onclick = addRow;
+$("delBtn").onclick = delRow;
+$("copyBtn").onclick = copyCSV;
+window.addEventListener("beforeunload", e => { if (dirty) e.preventDefault(); });
+
+render();
+</script>
+</body>
+</html>
