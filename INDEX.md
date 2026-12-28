@@ -1,6 +1,60 @@
 ﻿# Project index
 
-Generated 2026-12-28 12:39. Each file has a GitHub link (for reading in a browser) and a raw link (for AI tools). Tables are in the tables folder as CSV files.
+Generated 2026-12-28 13:30. Each file has a GitHub link (for reading in a browser) and a raw link (for AI tools). Tables are in the tables folder as CSV files.
+
+## AI.md
+
+- Last changed: 2026-12-28 13:30
+- Lines: 234
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/AI.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/AI.md
+
+## Role Success Criteria.md
+
+- Title: Role Success Criteria
+- Last changed: 2026-12-28 12:51
+- Lines: 26
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Role%20Success%20Criteria.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Role%20Success%20Criteria.md
+
+## Build, Buy, Partner.md
+
+- Title: Build, Buy, Partner
+- Last changed: 2026-12-28 12:50
+- Lines: 25
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Build%2C%20Buy%2C%20Partner.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Build%2C%20Buy%2C%20Partner.md
+
+## tables/Build, Buy, Partner-table-01.csv
+
+- Table: 2 columns, 3 rows
+- Last changed: 2026-12-28 12:50
+- Lines: 4
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/tables/Build%2C%20Buy%2C%20Partner-table-01.csv
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/tables/Build%2C%20Buy%2C%20Partner-table-01.csv
+
+## tables/AI-table-01.csv
+
+- Table: 3 columns, 10 rows
+- Last changed: 2026-12-28 12:44
+- Lines: 11
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/tables/AI-table-01.csv
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/tables/AI-table-01.csv
+
+## push.log
+
+- Last changed: 2026-12-28 12:40
+- Lines: 355
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.log
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.log
+
+## INDEX.md
+
+- Title: Project index
+- Last changed: 2026-12-28 12:39
+- Lines: 654
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/INDEX.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/INDEX.md
 
 ## LHH goals and planning.md
 
@@ -10,13 +64,6 @@ Generated 2026-12-28 12:39. Each file has a GitHub link (for reading in a browse
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/LHH%20goals%20and%20planning.md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/LHH%20goals%20and%20planning.md
 
-## AI.md
-
-- Last changed: 2026-12-28 12:31
-- Lines: 171
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/AI.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/AI.md
-
 ## LHH & Adecco.md
 
 - Title: LHH & Adecco
@@ -24,21 +71,6 @@ Generated 2026-12-28 12:39. Each file has a GitHub link (for reading in a browse
 - Lines: 14
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/LHH%20%26%20Adecco.md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/LHH%20%26%20Adecco.md
-
-## push.log
-
-- Last changed: 2026-12-28 10:25
-- Lines: 307
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.log
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.log
-
-## INDEX.md
-
-- Title: Project index
-- Last changed: 2026-12-28 10:25
-- Lines: 646
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/INDEX.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/INDEX.md
 
 ## 00-STATUS.md
 

@@ -169,3 +169,66 @@ What it means: Measuring if the AI actually drives the desired business and user
 Why it matters to LHH: The JD explicitly states success is "measurable candidate outcomes."
 Decision to make: Defining the North Star metric for the pilot (e.g., "Time to first interview" or "Pilot-to-paid conversion rate for the SME tier").
 Interview explanation: "I evaluate AI products on a balanced scorecard: candidate outcome (e.g., time-to-role), commercial viability (cost-to-serve reduction), and safety (escalation rate to human coaches)."
+
+## 2026-12-28 12:44:45
+- App: brave.exe
+- Window: Send remaining material - Brave
+- URL: https://chatgpt.com/c/6b2d1aeb-eb30-83eb-ac10-9e2da9798cd2
+- Table: [tables/AI-table-01.csv](tables/AI-table-01.csv) (edit it in the table page)
+
+The AI questions I would expect you to prepare
+These are the additional questions I would put into your interview preparation list.
+
+<!-- table: tables/AI-table-01.csv -->
+| Priority | Likely question | What a strong answer should cover |
+| --- | --- | --- |
+| Very high | How would you decide which parts of outplacement should be delivered by AI? | Candidate journey, value, risk, human intervention and experimentation. |
+| Very high | How would you prevent hallucinations in an AI career assistant? | Grounding, verified data, evaluation, uncertainty and escalation. |
+| Very high | How would you measure whether an AI product is working? | Technical quality, user value and candidate/commercial outcomes. |
+| Very high | How would you balance AI automation with human coaching? | Human value, risk, candidate preference and escalation criteria. |
+| High | How would you protect sensitive candidate information? | Data minimisation, access controls, privacy assessments and supplier governance. |
+| High | How would you test an AI product before launching it? | Test datasets, expert review, candidate pilots, acceptance criteria and monitoring. |
+| High | How would you decide whether to build, buy or partner for AI capabilities? | Differentiation, cost, speed, integration, control and risk. |
+| High | What would you do if candidates trusted AI recommendations that were incorrect? | Containment, investigation, correction, communication and improved guardrails. |
+| Medium | What is the difference between an AI assistant and an AI agent? | Conversational assistance versus multi-step actions using tools and permissions. |
+| Medium | How would you control AI costs as usage grows? | Model selection, usage limits, workflow optimisation and cost monitoring. |
+<!-- /table -->
+
+## 2026-12-28 13:28:31
+- App: brave.exe
+- Window: Send remaining material (1) - Brave
+- URL: https://chatgpt.com/c/6b3259eb-3d04-83eb-a19f-ee2e6fc720a5
+
+\[
+\text{Cost-to-serve} =
+\text{AI costs} + \text{Human costs} + \text{Other operating costs}
+\]
+For example, AI might reduce coaching time but introduce model, infrastructure, support and quality-control costs.
+
+## 2026-12-28 13:28:50
+- App: brave.exe
+- Window: Send remaining material (1) - Brave
+- URL: https://chatgpt.com/c/6b3259eb-3d04-83eb-a19f-ee2e6fc720a5
+
+You should understand:
+- Inference cost: what it costs to run AI models.
+- Cost per active candidate.
+- Human intervention cost.
+- Cost per completed service journey.
+- Gross margin at different price points.
+- Cost of poor-quality outputs and rework.
+The key question is:
+
+Does AI reduce the total cost of delivering a successful candidate outcome, without compromising quality?
+
+## 2026-12-28 13:30:03
+- App: brave.exe
+- Window: Send remaining material (1) - Brave
+- URL: https://chatgpt.com/c/6b3259eb-3d04-83eb-a19f-ee2e6fc720a5
+
+The strongest demonstration will be your ability to answer:
+- Is AI the right solution to this customer problem?
+- What should AI do, and where is human expertise essential?
+- How will we know the AI is reliable enough?
+- How will we test whether customers will pay?
+- Can we deliver better candidate outcomes at a lower cost?

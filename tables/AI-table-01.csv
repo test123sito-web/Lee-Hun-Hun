@@ -1,0 +1,11 @@
+Priority,Likely question,What a strong answer should cover
+Very high,How would you decide which parts of outplacement should be delivered by AI?,"Candidate journey, value, risk, human intervention and experimentation."
+Very high,How would you prevent hallucinations in an AI career assistant?,"Grounding, verified data, evaluation, uncertainty and escalation."
+Very high,How would you measure whether an AI product is working?,"Technical quality, user value and candidate/commercial outcomes."
+Very high,How would you balance AI automation with human coaching?,"Human value, risk, candidate preference and escalation criteria."
+High,How would you protect sensitive candidate information?,"Data minimisation, access controls, privacy assessments and supplier governance."
+High,How would you test an AI product before launching it?,"Test datasets, expert review, candidate pilots, acceptance criteria and monitoring."
+High,"How would you decide whether to build, buy or partner for AI capabilities?","Differentiation, cost, speed, integration, control and risk."
+High,What would you do if candidates trusted AI recommendations that were incorrect?,"Containment, investigation, correction, communication and improved guardrails."
+Medium,What is the difference between an AI assistant and an AI agent?,Conversational assistance versus multi-step actions using tools and permissions.
+Medium,How would you control AI costs as usage grows?,"Model selection, usage limits, workflow optimisation and cost monitoring."
