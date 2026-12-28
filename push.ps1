@@ -33,6 +33,8 @@ try {
     $ok = $false
     Write-Host "ERROR: $($_.Exception.Message)"
 }
+Write-Host "== Result: $(if ($ok) { 'OK' } else { 'FAIL' })"
+Write-Host "== Push finished $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')"
 Stop-Transcript | Out-Null
 $tmp = Join-Path $dir "push.status.tmp"
 Set-Content -LiteralPath $tmp -Value $(if ($ok) { "OK" } else { "FAIL" }) -Encoding ASCII

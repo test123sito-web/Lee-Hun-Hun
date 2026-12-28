@@ -214,3 +214,48 @@ SerializationVersion: 1.1.0.1
 -- Refreshing table copies
 WARNING: One or more headers were not specified. Default names starting with "H" have been used in place of any missing headers.
 -- Building index
+-- git add
+warning: in the working copy of 'push.log', LF will be replaced by CRLF the next time Git touches it
+
+-- git commit
+[main 7ed17fa] update 2026-12-27 22:55
+ 7 files changed, 186 insertions(+), 5301 deletions(-)
+ delete mode 100644 Sandbox - Sheet54.csv
+ delete mode 100644 Sandbox - Sheet54.tsv
+ delete mode 100644 _old/HR transcript in topic recap (2026-12-17 1315).md
+-- git push
+Enumerating objects: 11, done.
+Counting objects: 100% (11/11), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (5/5), done.
+Writing objects: 100% (6/6), 2.45 KiB | 418.00 KiB/s, done.
+Total 6 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), completed with 3 local objects.
+To https://github.com/test123sito-web/Lee-Hun-Hun.git
+   a7d5288..7ed17fa  main -> main
+**********************
+Windows PowerShell transcript end
+End time: 20261227225603
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261228102503
+Username: LAPTOP-KTT1KVE3\ax_jo
+RunAs User: LAPTOP-KTT1KVE3\ax_jo
+Configuration Name: 
+Machine: LAPTOP-KTT1KVE3 (Microsoft Windows NT 10.0.26300.0)
+Host Application: powershell -NoProfile -ExecutionPolicy Bypass -File C:\Interview\notes\push.ps1
+Process ID: 15248
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+== Push started 2026-12-28 10:25:04
+-- Refreshing table copies
+WARNING: One or more headers were not specified. Default names starting with "H" have been used in place of any missing headers.
+-- Building index

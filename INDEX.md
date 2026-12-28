@@ -1,6 +1,43 @@
 ﻿# Project index
 
-Generated 2026-12-27 22:55. Each file has a GitHub link (for reading in a browser) and a raw link (for AI tools). Tables are in the tables folder as CSV files.
+Generated 2026-12-28 10:25. Each file has a GitHub link (for reading in a browser) and a raw link (for AI tools). Tables are in the tables folder as CSV files.
+
+## 00-STATUS.md
+
+- Title: LHH Interview Preparation â€” Project Status
+- Last changed: 2026-12-28 10:24
+- Lines: 278
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/00-STATUS.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/00-STATUS.md
+
+## AI.md
+
+- Last changed: 2026-12-28 09:55
+- Lines: 89
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/AI.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/AI.md
+
+## push.ps1
+
+- Last changed: 2026-12-27 22:59
+- Lines: 41
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.ps1
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.ps1
+
+## push.log
+
+- Last changed: 2026-12-27 22:56
+- Lines: 261
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.log
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.log
+
+## INDEX.md
+
+- Title: Project index
+- Last changed: 2026-12-27 22:55
+- Lines: 646
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/INDEX.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/INDEX.md
 
 ## .gitignore
 
@@ -8,28 +45,6 @@ Generated 2026-12-27 22:55. Each file has a GitHub link (for reading in a browse
 - Lines: 4
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/.gitignore
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/.gitignore
-
-## push.ps1
-
-- Last changed: 2026-12-27 22:52
-- Lines: 39
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.ps1
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.ps1
-
-## push.log
-
-- Last changed: 2026-12-27 22:45
-- Lines: 216
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.log
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.log
-
-## INDEX.md
-
-- Title: Project index
-- Last changed: 2026-12-27 22:44
-- Lines: 669
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/INDEX.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/INDEX.md
 
 ## Interview preparation pack.md
 
@@ -497,14 +512,6 @@ Generated 2026-12-27 22:55. Each file has a GitHub link (for reading in a browse
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Capture%20methods%20table.md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Capture%20methods%20table.md
 
-## Mock-up answers (questions doc).md
-
-- Title: Mock-up answers (questions doc)
-- Last changed: 2026-12-27 18:16
-- Lines: 77
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Mock-up%20answers%20(questions%20doc).md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Mock-up%20answers%20(questions%20doc).md
-
 ## Proposition ideas.md
 
 - Title: Proposition ideas
@@ -512,6 +519,14 @@ Generated 2026-12-27 22:55. Each file has a GitHub link (for reading in a browse
 - Lines: 86
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Proposition%20ideas.md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Proposition%20ideas.md
+
+## Mock-up answers (questions doc).md
+
+- Title: Mock-up answers (questions doc)
+- Last changed: 2026-12-27 18:16
+- Lines: 77
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Mock-up%20answers%20(questions%20doc).md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Mock-up%20answers%20(questions%20doc).md
 
 ## LHHPMQS.md
 
@@ -550,27 +565,12 @@ Generated 2026-12-27 22:55. Each file has a GitHub link (for reading in a browse
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Action%20plan%20and%20deliverables%20roadmap.md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Action%20plan%20and%20deliverables%20roadmap.md
 
-## AI.md
-
-- Last changed: 2026-12-25 14:24
-- Lines: 57
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/AI.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/AI.md
-
 ## PROJECTMANAGEMENT.md
 
 - Last changed: 2026-12-25 14:17
 - Lines: 8
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/PROJECTMANAGEMENT.md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/PROJECTMANAGEMENT.md
-
-## 00-STATUS.md
-
-- Title: Status
-- Last changed: 2026-12-25 13:03
-- Lines: 1
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/00-STATUS.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/00-STATUS.md
 
 ## Recap 24 December.md
 

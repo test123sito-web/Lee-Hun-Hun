@@ -55,3 +55,35 @@ Build, buy or partner: Yoodli is a precedent for buying a specialist capability 
 Unit economics: inference cost per user, against an "affordable" price point.
 
 Platform fit: how an AI-native offer could sit alongside Salesforce and Microsoft infrastructure. The role's stack isn't stated in the JD.
+
+## 2026-12-28 09:55:32
+- App: brave.exe
+- Window: Read Repository Link - Brave
+- URL: https://chatgpt.com/c/6b322f9b-0a90-83eb-8789-32cb9c92b54d
+
+Understand what LHH is looking for
+
+You need to understand the expectations behind the role, not just demonstrate general AI knowledge.
+
+In particular:
+- What does LHH mean by AI-native product innovation?
+- What problems do they expect AI to solve?
+- How do they envisage AI changing their existing services and propositions?
+- What is the expected balance between AI automation and human expertise?
+- What matters to them regarding reliability, privacy, trust and commercial viability?
+- What would distinguish a genuinely AI-native proposition from an existing product with AI features added?
+
+## 2026-12-28 09:55:56
+- App: brave.exe
+- Window: Read Repository Link - Brave
+- URL: https://chatgpt.com/c/6b322f9b-0a90-83eb-8789-32cb9c92b54d
+
+Prepare your positioning and answers
+
+Develop material that demonstrates:
+- Your understanding of AI-native product development.
+- How you would identify and evaluate AI opportunities.
+- How you would design human-in-the-loop experiences.
+- How you would manage hallucinations, reliability, privacy and guardrails.
+- How you would evaluate the business value of AI.
+- How you would approach building and launching an AI-native proposition.
