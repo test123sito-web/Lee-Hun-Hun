@@ -93,17 +93,21 @@ All remaining substantive preparation is organised around three priorities. Thes
 | A5 | Identify the most relevant AI topics and expectations for the role | IN PROGRESS |
 | A6 | Understand AI-native product development versus adding AI to existing products | IN PROGRESS |
 
+**Research position:** AI.md now consolidates the LHH AI ecosystem research, role-specific AI expectations, relevant AI concepts, likely interview questions and practical scenarios. Research is substantially complete, but the tasks remain IN PROGRESS until the material has been checked against the role and the distinction between verified LHH facts, reasonable inference and unknowns is clear. The actual technology stack and architecture for this new proposition remain unconfirmed.
+
 ### B. Answer preparation
 
 | ID | Task | Status |
 |---|---|---|
 | A7 | Prepare positioning on AI-native product development | IN PROGRESS |
-| A8 | Prepare answers on AI opportunity identification and evaluation | NOT STARTED |
+| A8 | Prepare answers on AI opportunity identification and evaluation | IN PROGRESS |
 | A9 | Prepare positioning on human-in-the-loop and hybrid experiences | IN PROGRESS |
-| A10 | Prepare answers on reliability, hallucinations and evaluation | NOT STARTED |
-| A11 | Prepare answers on privacy, trust, governance and guardrails | NOT STARTED |
-| A12 | Prepare answers on AI product metrics, cost and commercial viability | NOT STARTED |
+| A10 | Prepare answers on reliability, hallucinations and evaluation | IN PROGRESS |
+| A11 | Prepare answers on privacy, trust, governance and guardrails | IN PROGRESS |
+| A12 | Prepare answers on AI product metrics, cost and commercial viability | IN PROGRESS |
 | A13 | Prepare examples demonstrating practical AI-assisted product management | IN PROGRESS |
+
+**Answer-preparation position:** AI.md contains question prompts, frameworks and answer ingredients for these topics. Complete, personalised answers are not yet ready. In particular, the practical examples involving the Gemini API and the AI-enabled supplier-service workflow need to be verified in detail: what the workflow did, what was implemented, the user's personal contribution, whether it was a prototype or live capability, how outputs were checked and what outcome was measured.
 
 ### C. Answer delivery
 
@@ -114,11 +118,13 @@ All remaining substantive preparation is organised around three priorities. Thes
 | A16 | Test ability to explain technical and commercial trade-offs | NOT STARTED |
 
 **Completion criteria:**
-- LHH's interests and expectations are understood.
+- LHH's interests and expectations are understood, with facts, inferences and unknowns distinguished.
 - Relevant AI concepts can be explained in practical product terms.
-- Answers demonstrate commercial and customer-oriented thinking.
-- AI risks and limitations can be discussed confidently.
+- Complete answers are prepared for AI opportunity evaluation, human-in-the-loop design, reliability/evaluation, responsible AI, metrics/unit economics and build/buy/partner decisions.
+- Practical AI examples are accurate and clearly distinguish personal contribution from team or tool capability.
+- AI risks and limitations can be discussed confidently, including hallucinations, bias, privacy, trust and escalation.
 - The candidate can explain how to identify, develop, validate and launch AI-native propositions.
+- Answers and trade-offs have been practised aloud without relying on notes.
 
 ---
 
@@ -172,7 +178,7 @@ Relevant materials include:
 - Elena background and company news.
 - Behavioural questions and STAR story bank.
 - Product strategy frameworks and scenarios.
-- AI-native product research.
+- [AI-native product research and interview preparation](AI.md) — research substantially consolidated; complete personalised answers and spoken practice remain outstanding.
 - Interview scripts and mock interview recordings.
 
 Add direct Markdown links to the corresponding files when maintaining this document.
@@ -200,7 +206,7 @@ Track preparation progress separately from interview readiness.
 |---|---|---|
 | Behavioural | IN PROGRESS | IN PROGRESS |
 | Product strategy | IN PROGRESS | IN PROGRESS |
-| AI | IN PROGRESS | NOT YET ASSESSED |
+| AI | IN PROGRESS — research substantially complete; personalised answers still in preparation | NOT STARTED — spoken delivery and trade-off practice not yet completed |
 
 These are qualitative assessments, not percentage-completion estimates.
 
@@ -219,9 +225,10 @@ A priority should only be considered ready when both its material and practical 
 - Ability to handle unfamiliar scenarios demonstrated in practice.
 
 **AI**
-- LHH's interests and expectations understood.
-- Relevant answers prepared.
-- Ability to explain AI product decisions, risks and commercial implications demonstrated.
+- LHH's interests and expectations understood, with facts, inferences and unknowns distinguished.
+- Complete, personalised answers prepared for the core AI product questions.
+- Practical AI experience verified and explained accurately.
+- Ability to explain AI product decisions, risks and commercial implications demonstrated through spoken practice.
 
 ---
 
@@ -233,7 +240,7 @@ The next actions should be updated whenever a work session is completed.
 |---|---|
 | Behavioural | Consolidate the nine questions, identify missing material and complete the outstanding STAR stories. |
 | Product strategy | Consolidate the framework and practise applying it to representative LHH questions. |
-| AI | Identify the most important LHH-specific AI expectations and map them to questions requiring prepared answers. |
+| AI | Verify the Gemini API and supplier-service examples; prepare five complete answers (AI opportunity evaluation, AI-versus-human design, reliability/responsible AI, evaluation metrics, and commercial viability); then practise scenarios and technical/commercial trade-offs. |
 
 **Overall next action:** Continue with the three primary priorities, giving particular attention to completing missing preparation material before increasing the intensity of mock practice.
 
@@ -270,6 +277,7 @@ This document is the authoritative, live project-management record for interview
 | Date | Change |
 |---|---|
 | 28 December 2026 | Replaced previous status structure with three primary preparation priorities. Removed Karen outreach and Tungsten placeholder correction from active work. Established separate tracking for content preparation, delivery practice and readiness. |
+| 28 December 2026 | Reconciled AI status against AI.md: research and question/framework material are substantially consolidated; A7–A13 remain in progress because complete personalised answers and verified practical examples are outstanding; A14–A16 remain not started pending spoken practice. Updated AI readiness criteria and next actions. |
 
 ---
 

@@ -232,3 +232,14 @@ The strongest demonstration will be your ability to answer:
 - How will we know the AI is reliable enough?
 - How will we test whether customers will pay?
 - Can we deliver better candidate outcomes at a lower cost?
+
+## 2026-12-28 13:38:39
+- App: brave.exe
+- Window: Send remaining material (1) - Brave
+- URL: https://chatgpt.com/c/6b3259eb-3d04-83eb-a19f-ee2e6fc720a5
+
+1. How would you identify and evaluate an opportunity for AI?
+2. How would you decide what should be AI-driven versus human-led?
+3. How would you ensure reliability, privacy and responsible AI?
+4. How would you measure the success of an AI product?
+5. How would you develop, validate and launch an AI-native proposition?

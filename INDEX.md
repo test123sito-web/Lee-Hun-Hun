@@ -1,13 +1,36 @@
 ﻿# Project index
 
-Generated 2026-12-28 13:30. Each file has a GitHub link (for reading in a browser) and a raw link (for AI tools). Tables are in the tables folder as CSV files.
+Generated 2026-12-28 13:42. Each file has a GitHub link (for reading in a browser) and a raw link (for AI tools). Tables are in the tables folder as CSV files.
+
+## 00-STATUS.md
+
+- Title: LHH Interview Preparation â€” Project Status
+- Last changed: 2026-12-28 13:42
+- Lines: 286
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/00-STATUS.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/00-STATUS.md
 
 ## AI.md
 
-- Last changed: 2026-12-28 13:30
-- Lines: 234
+- Last changed: 2026-12-28 13:38
+- Lines: 245
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/AI.md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/AI.md
+
+## push.log
+
+- Last changed: 2026-12-28 13:30
+- Lines: 406
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.log
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.log
+
+## INDEX.md
+
+- Title: Project index
+- Last changed: 2026-12-28 13:30
+- Lines: 686
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/INDEX.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/INDEX.md
 
 ## Role Success Criteria.md
 
@@ -41,21 +64,6 @@ Generated 2026-12-28 13:30. Each file has a GitHub link (for reading in a browse
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/tables/AI-table-01.csv
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/tables/AI-table-01.csv
 
-## push.log
-
-- Last changed: 2026-12-28 12:40
-- Lines: 355
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.log
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.log
-
-## INDEX.md
-
-- Title: Project index
-- Last changed: 2026-12-28 12:39
-- Lines: 654
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/INDEX.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/INDEX.md
-
 ## LHH goals and planning.md
 
 - Title: LHH
@@ -71,14 +79,6 @@ Generated 2026-12-28 13:30. Each file has a GitHub link (for reading in a browse
 - Lines: 14
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/LHH%20%26%20Adecco.md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/LHH%20%26%20Adecco.md
-
-## 00-STATUS.md
-
-- Title: LHH Interview Preparation â€” Project Status
-- Last changed: 2026-12-28 10:24
-- Lines: 278
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/00-STATUS.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/00-STATUS.md
 
 ## push.ps1
 
