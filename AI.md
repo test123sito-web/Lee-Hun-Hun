@@ -87,3 +87,85 @@ Develop material that demonstrates:
 - How you would manage hallucinations, reliability, privacy and guardrails.
 - How you would evaluate the business value of AI.
 - How you would approach building and launching an AI-native proposition.
+
+## 2026-12-28 12:27:53
+- App: brave.exe
+- Window: 👉 LHH AI Product Innovation Fit Assessment – Qwen - Brave
+- URL: https://chat.qwen.ai/c/a51a44c8-736c-441e-a487-a27792e4e9b2
+
+Missing AI Question (LHH Context)
+Competency Tested
+Why Elena Will Ask This
+Your BLUF Answer Strategy (Rule of 2/3)
+1. "How do you decide what should be automated by AI and what must remain a human touchpoint?"
+Human-in-the-Loop Design
+LHH’s brand is built on compassionate career transition. She needs to know you won’t build a cold, hallucinating chatbot that damages trust.
+1. Map the journey by emotional stakes & complexity.
+2. AI handles high-volume, low-stakes tasks (e.g., resume parsing).
+3. Humans handle high-stakes, high-empathy moments (e.g., layoff grief counseling).
+2. "How do you validate 'willingness to pay' and commercial viability for an AI-native proposition, not just user desire?"
+Commercial Rigor
+The JD explicitly demands owning the business model to "unlock new markets" at a lower price point. Pure tech PMs fail here.
+1. Don't build until you test pricing.
+2. Use concierge MVPs or fake-door tests to measure actual payment intent.
+3. Cite Nirbuy’s 75% pilot-to-paid conversion via early pricing validation.
+3. "How do you decide whether to build an AI capability in-house, buy a vendor solution, or partner?"
+Strategic Build vs. Buy
+The Innovation Lab moves fast. She wants to know you won’t waste 6 months building a commodity feature (like basic resume parsing) that a vendor already solves.
+1. Build only if it’s a core, defensible differentiator (e.g., proprietary LHH career data).
+2. Buy/Partner for commodity features (e.g., basic transcription, generic LLM APIs) to accelerate time-to-value.
+4. "How do you define success metrics for a 0-to-1 AI product before it has scale or historical data?"
+Stage-Gate & Measurement
+You can’t rely on lagging revenue metrics on day one. She needs to see you set leading indicators and kill-switches.
+1. Define a North Star metric (e.g., "Time to first actionable career insight").
+2. Set guardrail metrics (e.g., "AI hallucination rate < 2%", "Human escalation rate").< the loop.
+5. "How do you ensure your AI products are safe, unbiased, and have proper guardrails, especially for vulnerable users?"
+Responsible AI & Risk
+Career transition users are highly vulnerable. A biased AI recommending jobs based on gender or age is a massive legal/reputational risk for Adecco/LHH.
+1. Implement strict data anonymization and PII stripping pre-prompt.
+2. Use RAG (Retrieval-Augmented Generation) grounded only in verified LHH career data, not open-web LLM guesses.
+3. Mandate human-in-the-loop review for high-stakes outputs.
+
+## 2026-12-28 12:29:32
+- App: brave.exe
+- Window: 👉 LHH AI Product Innovation Fit Assessment – Qwen - Brave
+- URL: https://chat.qwen.ai/c/a51a44c8-736c-441e-a487-a27792e4e9b2
+
+Q1: "How would you determine what parts of the outplacement journey should be AI-driven versus human-coached?"
+Why they ask: To test your "Human-AI Workflow Design" competency and empathy for the end-user.
+Strong answer demonstrates: A framework based on task complexity and emotional stakes.
+LHH Fact to weave in: Reference LHH Career Studio’s existing blend of tools and coaching, proposing a tiered model where AI handles initial skills mapping (like Career Canvas), freeing up coaches for high-value interview prep.
+Q2: "Tell me about a time you had to validate a new business model or pricing strategy before committing engineering resources."
+Why they ask: To test "Commercial Validation." The JD mentions "willingness to pay" and "cost to serve" multiple times.
+Strong answer demonstrates: Running a paid pilot or concierge MVP, not just a survey.
+LHH Fact to weave in: Your Nirbuy 75% pilot-to-paid conversion story, explicitly mentioning how you tested pricing with early adopters.
+Q3: "You have a tight deadline to launch a pilot, but the Head of AI Products raises a valid concern about data privacy and potential AI hallucinations. How do you proceed?"
+Why they ask: To test "Responsible AI & Risk Mitigation" and stakeholder management.
+Strong answer demonstrates: You don't ignore the risk, nor do you let it cause paralysis. You scope down the pilot to a low-risk environment (e.g., internal employees or a closed beta) with strict human-in-the-loop guardrails.
+LHH Fact to weave in: Acknowledge that LHH handles sensitive employee data during redundancies, making trust and compliance non-negotiable.
+Q4: "How do you synthesize conflicting feedback from candidates (who want free, unlimited coaching) and buyers/HR leaders (who want the lowest possible cost)?"
+Why they ask: To test your ability to "synthesise messy inputs" and define a viable value proposition.
+Strong answer demonstrates: You focus on the outcome (getting a new job faster), not the feature (hours of coaching). You use data to prove that targeted, AI-guided interventions can achieve the same outcome at a lower cost.
+
+## 2026-12-28 12:31:59
+- App: brave.exe
+- Window: 👉 LHH AI Product Innovation Fit Assessment – Qwen - Brave
+- URL: https://chat.qwen.ai/c/a51a44c8-736c-441e-a487-a27792e4e9b2#bk-essential-ai-knowledge-to-acqu-1798460991842
+
+Essential AI Knowledge to Acquire (The Smallest Practical Body)
+You do not need to know how to train an LLM. You need to know how to productize one safely and profitably.
+Human-in-the-Loop (HITL) Design:
+What it means: Designing systems where AI handles high-volume, low-risk tasks, but escalates to a human for high-stakes or ambiguous situations.
+Why it matters to LHH: Career transition is emotionally sensitive. An AI giving bad advice could cause reputational damage or legal liability.
+Decision to make: At what engagement drop-off metric does the system automatically flag a candidate for a human coach intervention?
+Interview explanation: "I design AI as an augmentation layer, not a replacement. For example, AI drafts the resume, but a human coach reviews it if the candidate fails two practice interviews."
+Retrieval-Augmented Generation (RAG) vs. Fine-Tuning:
+What it means: RAG feeds the AI real-time, verified external data (like LHH's labor market insights) at query time, rather than hardcoding it into the model.
+Why it matters to LHH: Career advice must be accurate and up-to-date. RAG reduces hallucinations and allows LHH to leverage its proprietary data moat.
+Decision to make: Build an internal RAG pipeline using LHH's existing career data, or partner with an existing labor market API (e.g., Lightcast)?
+Interview explanation: "I would advocate for a RAG architecture grounded in LHH's proprietary labor market data to ensure career recommendations are factual and defensible, rather than relying on a base LLM's general knowledge."
+AI Evaluation Metrics (Beyond Accuracy):
+What it means: Measuring if the AI actually drives the desired business and user outcome, not just if the code runs.
+Why it matters to LHH: The JD explicitly states success is "measurable candidate outcomes."
+Decision to make: Defining the North Star metric for the pilot (e.g., "Time to first interview" or "Pilot-to-paid conversion rate for the SME tier").
+Interview explanation: "I evaluate AI products on a balanced scorecard: candidate outcome (e.g., time-to-role), commercial viability (cost-to-serve reduction), and safety (escalation rate to human coaches)."

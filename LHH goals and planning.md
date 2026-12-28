@@ -950,3 +950,16 @@ Gemini Against it
 **Holiday Hiring Stagnation**: In the UK and US (The Adecco Group / LHH), the week between Christmas and New Year is a skeleton-crew period. Even if Elena is working, hiring managers interviewing on December 29–30 are often clearing backlog while mentally on holiday, or they may push your request into the first week of January anyway.
 **Late Stage Interview Competition**: Interviewing on Dec 30 or Jan 5 puts you in a second wave where you aren't just meeting the bar—you have to displace someone already advancing.
 **The 1-Month Notice Constraint:** A March 1, 2027 start date means your contract must be signed by **January 31, 2027** to serve a 1-month notice."""""""
+
+## 2026-12-28 12:36:23
+- App: brave.exe
+- Window: 👉 LHH AI Product Innovation Fit Assessment – Qwen - Brave
+- URL: https://chat.qwen.ai/c/a51a44c8-736c-441e-a487-a27792e4e9b2#bk-essential-ai-knowledge-to-acqu-1798460991842
+
+Problem: LHH’s high-touch model is too expensive for mid-market.
+Mandate: Design, prototype, and validate a lower-cost, AI-driven tier that maintains "meaningful candidate outcomes" while drastically reducing "cost to serve" to unlock new markets.
+Skills: Synthesize messy discovery data, prove commercial viability (pricing, unit economics, willingness to pay), and make ruthless build/buy/partner decisions. Establish clear stage-gates to kill bad ideas early and save engineering capacity.
+Execution: Orchestrate cross-functional delivery with 0 direct reports, aligning designers, AI leads, and coaches to move concepts from pilot to build.
+Methodology: Run paid pilots and use "satisficing" (good enough) to test assumptions quickly rather than seeking perfection.
+GenAI: Design guardrails against hallucinations, bias, and privacy breaches, balancing AI automation with LHH’s "compassionate" brand promise (knowing where human coaching is non-negotiable).
+B2B2C Tension: Satisfy the Buyer’s (Employer) need for ROI and duty of care, while delivering a scalable, empathetic experience for the User (Candidate).

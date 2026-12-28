@@ -1,6 +1,44 @@
 ﻿# Project index
 
-Generated 2026-12-28 10:25. Each file has a GitHub link (for reading in a browser) and a raw link (for AI tools). Tables are in the tables folder as CSV files.
+Generated 2026-12-28 12:39. Each file has a GitHub link (for reading in a browser) and a raw link (for AI tools). Tables are in the tables folder as CSV files.
+
+## LHH goals and planning.md
+
+- Title: LHH
+- Last changed: 2026-12-28 12:36
+- Lines: 965
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/LHH%20goals%20and%20planning.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/LHH%20goals%20and%20planning.md
+
+## AI.md
+
+- Last changed: 2026-12-28 12:31
+- Lines: 171
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/AI.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/AI.md
+
+## LHH & Adecco.md
+
+- Title: LHH & Adecco
+- Last changed: 2026-12-28 12:15
+- Lines: 14
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/LHH%20%26%20Adecco.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/LHH%20%26%20Adecco.md
+
+## push.log
+
+- Last changed: 2026-12-28 10:25
+- Lines: 307
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.log
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.log
+
+## INDEX.md
+
+- Title: Project index
+- Last changed: 2026-12-28 10:25
+- Lines: 646
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/INDEX.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/INDEX.md
 
 ## 00-STATUS.md
 
@@ -10,34 +48,12 @@ Generated 2026-12-28 10:25. Each file has a GitHub link (for reading in a browse
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/00-STATUS.md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/00-STATUS.md
 
-## AI.md
-
-- Last changed: 2026-12-28 09:55
-- Lines: 89
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/AI.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/AI.md
-
 ## push.ps1
 
 - Last changed: 2026-12-27 22:59
 - Lines: 41
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.ps1
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.ps1
-
-## push.log
-
-- Last changed: 2026-12-27 22:56
-- Lines: 261
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.log
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.log
-
-## INDEX.md
-
-- Title: Project index
-- Last changed: 2026-12-27 22:55
-- Lines: 646
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/INDEX.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/INDEX.md
 
 ## .gitignore
 
@@ -512,14 +528,6 @@ Generated 2026-12-28 10:25. Each file has a GitHub link (for reading in a browse
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Capture%20methods%20table.md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Capture%20methods%20table.md
 
-## Proposition ideas.md
-
-- Title: Proposition ideas
-- Last changed: 2026-12-27 18:16
-- Lines: 86
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Proposition%20ideas.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Proposition%20ideas.md
-
 ## Mock-up answers (questions doc).md
 
 - Title: Mock-up answers (questions doc)
@@ -527,6 +535,14 @@ Generated 2026-12-28 10:25. Each file has a GitHub link (for reading in a browse
 - Lines: 77
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Mock-up%20answers%20(questions%20doc).md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Mock-up%20answers%20(questions%20doc).md
+
+## Proposition ideas.md
+
+- Title: Proposition ideas
+- Last changed: 2026-12-27 18:16
+- Lines: 86
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Proposition%20ideas.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Proposition%20ideas.md
 
 ## LHHPMQS.md
 
@@ -587,14 +603,6 @@ Generated 2026-12-28 10:25. Each file has a GitHub link (for reading in a browse
 - Lines: 592
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Recap%2021%20December.md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Recap%2021%20December.md
-
-## LHH goals and planning.md
-
-- Title: LHH
-- Last changed: 2026-12-21 16:15
-- Lines: 952
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/LHH%20goals%20and%20planning.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/LHH%20goals%20and%20planning.md
 
 ## How I spent last weeks.md
 
