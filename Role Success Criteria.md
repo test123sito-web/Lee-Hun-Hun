@@ -104,3 +104,24 @@ There is also a distinction between the person who likes the service and the per
 | Pricing | Is the price too high, or is the pricing model inappropriate? |
 | Buying process | Is there a budget owner, purchasing authority or procurement obstacle? |
 <!-- /table -->
+
+## 2026-12-29 17:35:33
+- App: brave.exe
+- Window: Finalise Interview Questions - Brave
+- URL: https://chatgpt.com/c/6b33c9dc-c270-83eb-b957-4e151aa7fb31
+- Table: [tables/Role Success Criteria-table-03.csv](tables/Role Success Criteria-table-03.csv) (edit it in the table page)
+
+metrics
+Your decision to keep the detailed metrics for follow-up questions is sensible. You don't need to overload the main answer.
+
+<!-- table: tables/Role Success Criteria-table-03.csv -->
+| Metric | What it tells you |
+| --- | --- |
+| Pilot-to-paid conversion | Whether buyers see enough value to pay |
+| Cost per candidate | Cost efficiency of delivery |
+| Cost per successful outcome | Cost relative to the value delivered |
+| Coaching hours per candidate | How much human support the model requires |
+| Gross margin | Whether the proposition is commercially sustainable |
+<!-- /table -->
+
+One distinction worth remembering: cost per candidate measures efficiency; cost per successful outcome measures efficiency relative to impact. Both matter.
