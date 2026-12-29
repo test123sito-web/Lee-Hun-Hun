@@ -127,3 +127,27 @@ If a recommendation turned out to be biased or wrong in a pilot, I'd pause the a
 
 Specific market regulations:
 For sensitive data, I'd apply data minimisation and set clear boundaries on what candidate information the system can use, how long it's stored, and who can access it. I'd work with the legal team to ensure the product meets the relevant requirements in each market, including UK GDPR, EU GDPR and the EU AI Act, as well as applicable US federal and state privacy and AI regulations.
+
+## 2026-12-29 17:13:15
+- App: brave.exe
+- Window: Finalise Interview Questions - Brave
+- URL: https://chatgpt.com/c/6b33c9dc-c270-83eb-b957-4e151aa7fb31
+
+AI versus human boundary question (Tier 1 #4, also D1 and A6 in your bank
+and 
+1. How would you design human-in-the-loop controls?
+
+How would you decide which tasks are suitable for automation?
+
+How would you protect candidates when AI is handling sensitive or consequential situations?
+
+How would you measure whether AI automation is improving the candidate experience?
+
+How would you respond when candidates need more support than the AI can provide?
+
+
+I'd start by mapping the candidate journey step by step and sorting each task by three things: how repeatable it is, how much emotional weight it carries, and what happens if it goes wrong. Repeatable, relatively low-risk tasks, such as formatting a CV, organising a job-search plan or preparing interview practice questions, are good candidates for AI, provided we have appropriate quality checks. Tasks that need empathy, judgement or accountability, such as interpreting a difficult offer, handling a redundancy conversation or deciding whether to accept a lower-paid role, should remain coach-led, with AI supporting preparation behind the scenes.
+
+I'd also set escalation triggers before launch: signs of distress, a high-stakes decision, repeated uncertainty from the AI, or a candidate asking for a person. Those triggers matter more than the default split, because the handover has to happen before someone is left without help.
+
+I wouldn't assume more automation is better. I'd test it by comparing candidate outcomes and satisfaction between AI-led and human-supported approaches for suitable tasks, while monitoring whether candidates feel unsupported, not just whether the task was completed. If the AI-led approach performs as well against our quality and outcome criteria, we'd expand it; if not, we'd keep the coach involved.

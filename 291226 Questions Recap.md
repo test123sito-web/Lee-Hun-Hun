@@ -117,3 +117,51 @@ E. Leadership, execution and collaboration
 6. How would you operate autonomously when your manager is unavailable?
 7. How would you communicate a recommendation to stop an initiative to senior leadership?
 8. How would you represent the Innovation Lab's work to senior leaders or clients?
+
+## 2026-12-29 17:16:46
+- App: brave.exe
+- Window: Interview question scoring by tier - Claude - Brave
+- URL: https://claude.ai/chat/a976decf-c4b2-3a2b-8bfe-9d8b49ba1dc5
+- Table: [tables/291226 Questions Recap-table-01.csv](tables/291226 Questions Recap-table-01.csv) (edit it in the table page)
+
+Here are the scores, using Tier 1 = 5, Tier 2 = 3, Tier 3 = 1 (Source 3's Priority 1/2/3 mapped the same way). Each row is a question theme, with the wording kept in the sources. Where a source doesn't include a question, it's marked "–".
+
+<!-- table: tables/291226 Questions Recap-table-01.csv -->
+| Rank | Question theme | Source 1 | Source 2 | Source 3 | Total |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Taking an ambiguous idea to commercial validation | 5 | 5 | 5 | 15 |
+| 2 | Failed product bet (also covers "stopped" in Source 2) | 5 | 5 | 5 | 15 |
+| 3 | Willingness-to-pay validation | 5 | 5 | 5 | 15 |
+| 4 | Driving execution / influencing without formal authority | 5 | 5 | 5 | 15 |
+| 5 | Deciding what AI automates versus what humans lead | 5 | 5 | 5 | 15 |
+| 6 | Lower-cost AI-native proposition design | 5 | 5 | 5 | 15 |
+| 7 | First 30/60/90 days | 5 | 5 | 5 | 15 |
+| 8 | AI reliability, privacy and responsible use | 5 | 3 | 5 | 13 |
+| 9 | Disagreement with Head of AI Products / development partner | 3 | 5 | 5 | 13 |
+| 10 | Engagement high but outcomes poor | 3 | 3 | 5 | 11 |
+| 11 | Success metrics for a new product | 5 | – | 3 | 8 |
+| 12 | Privacy or hallucination concern before launch | 3 | – | 5 | 8 |
+| 13 | Why this role and why LHH | – | 5 | 3 | 8 |
+| 14 | Cannibalisation of Career Studio | 3 | 3 | 3 | 9 |
+| 15 | Differentiation from free AI assistants | 3 | 3 | 3 | 9 |
+| 16 | Build, buy or partner | 3 | 3 | 3 | 9 |
+| 17 | Improving Career Studio | 1 | 3 | 3 | 7 |
+| 18 | Costs and scaling / AI cost control | 3 | 1 | 3 | 7 |
+| 19 | Segment to target first | 3 | – | 3 | 6 |
+| 20 | Paid pilot; scale, pivot or stop | – | 3 | 3 | 6 |
+| 21 | Buyer/user or candidate/employer conflicting needs | 3 | – | 3 | 6 |
+| 22 | Why leave your own business for a corporate Lab | – | 5 | – | 5 |
+| 23 | Winning coaches' support | 1 | 3 | 1 | 5 |
+| 24 | Stopping an initiative and telling leadership | – | – | 5 | 5 |
+| 25 | Evaluating AI-generated recommendations | 3 | 1 | – | 4 |
+| 26 | Competitors | – | – | 3 | 3 |
+| 27 | Managing a development partner | – | – | 3 | 3 |
+| 28 | Clarifying Tungsten scope | – | 3 | – | 3 |
+| 29 | RAG versus fine-tuning | 1 | 1 | 1 | 3 |
+| 30 | Assistant versus agent | 1 | 1 | 1 | 3 |
+| 31 | Integration into LHH's ecosystem | 1 | 1 | 1 | 3 |
+| 32 | Hallucination handling | 1 | 1 | – | 2 |
+| 33 | Country adaptation | 1 | – | 1 | 2 |
+| 34 | Bias in AI outputs | – | 1 | – | 1 |
+| 35 | Using proprietary LHH data | 1 | – | – | 1 |
+<!-- /table -->
