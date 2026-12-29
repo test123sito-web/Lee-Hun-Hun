@@ -1,19 +1,26 @@
 ﻿# Project index
 
-Generated 2026-12-29 16:57. Each file has a GitHub link (for reading in a browser) and a raw link (for AI tools). Tables are in the tables folder as CSV files.
+Generated 2026-12-29 17:02. Each file has a GitHub link (for reading in a browser) and a raw link (for AI tools). Tables are in the tables folder as CSV files.
+
+## .gitignore
+
+- Last changed: 2026-12-29 17:01
+- Lines: 6
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/.gitignore
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/.gitignore
 
 ## push.log
 
-- Last changed: 2026-12-29 16:51
-- Lines: 517
+- Last changed: 2026-12-29 16:57
+- Lines: 561
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.log
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.log
 
 ## INDEX.md
 
 - Title: Project index
-- Last changed: 2026-12-29 16:50
-- Lines: 774
+- Last changed: 2026-12-29 16:57
+- Lines: 781
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/INDEX.md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/INDEX.md
 
@@ -196,13 +203,6 @@ Generated 2026-12-29 16:57. Each file has a GitHub link (for reading in a browse
 - Lines: 41
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.ps1
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.ps1
-
-## .gitignore
-
-- Last changed: 2026-12-27 22:55
-- Lines: 4
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/.gitignore
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/.gitignore
 
 ## Interview preparation pack.md
 
