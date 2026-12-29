@@ -43,3 +43,42 @@
 - **Biased or inaccurate AI output** — _An AI-generated career pivot recommendation gives biased or inaccurate advice during a pilot. How do you respond?_
 - **AI evals, privacy, and unit-cost spikes** — _How would you set up evaluation gates, data-privacy boundaries, and cost-to-serve controls before scaling an AI-native pilot?_ _(Added gap)_
 - **New buyer/channel expansion (e.g., B2C/early careers)** — _How would you test a new buyer or channel (such as early careers or SMEs) without diluting LHH's enterprise brand?_ _(Added gap)_
+
+## 2026-12-28 16:38:34
+- App: brave.exe
+- Window: Product teardown (2) - Brave
+- URL: https://chatgpt.com/c/6b3284fd-3bc0-83eb-a778-81fddc427993
+
+“negotiate the best solution for every stakeholder” is too vague for a Product Innovation Lead interview. The interviewer will want to hear how you resolve disagreement using evidence and the product's objectives, rather than simply finding a compromise.
+
+A stronger approach:
+1. Understand: Explore their concerns and the evidence behind their position.
+2. Clarify: Identify where you agree and what specifically you disagree about.
+3. Evaluate: Compare both positions against candidate outcomes, commercial viability, technical feasibility, risk and delivery constraints.
+4. Decide: Agree on a direction, or propose a prototype/experiment to resolve uncertainty.
+5. Align: Make the decision, rationale, ownership and next steps clear.
+
+## 2026-12-28 16:48:29
+- App: brave.exe
+- Window: Product teardown (2) - Brave
+- URL: https://chatgpt.com/c/6b3284fd-3bc0-83eb-a778-81fddc427993
+
+How would you handle a disagreement with the product designer or Head of AI Products about the direction of the new proposition?
+
+Answer
+
+I would first seek to understand their perspective, including the concerns and evidence behind their position. I would identify where we agree, what specifically we disagree about, and why they assess the situation differently.
+
+I would then bring the discussion back to our shared objectives: delivering meaningful candidate outcomes, maintaining commercial viability and ensuring the product can be delivered safely and reliably.
+
+I would evaluate both perspectives against the available evidence, including customer research, pilot results, technical feasibility, operational constraints and the risks involved.
+
+If we still disagreed, I would try to resolve the uncertainty through further validation or a targeted experiment rather than allowing the discussion to become a matter of opinion.
+
+For example, if the Head of AI Products believed a proposed AI capability was too risky, I would ask which specific risks remained despite the pilot results. A successful pilot would provide evidence to proceed, but I would still check whether reliability, safety and scalability had been adequately validated. If necessary, I would propose additional testing or a narrower initial scope.
+
+Finally, I would ensure that the decision, rationale, responsibilities and next steps were clear and understood by the relevant stakeholders.
+
+Conclusion: My objective would not be to win the argument or find a compromise at any cost. It would be to reach the strongest evidence-based decision for the product, its users and the business.
+
+Framework: Understand → Clarify → Evaluate → Validate → Align.

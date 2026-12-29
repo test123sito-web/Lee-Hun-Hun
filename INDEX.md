@@ -1,6 +1,154 @@
 ﻿# Project index
 
-Generated 2026-12-28 13:42. Each file has a GitHub link (for reading in a browser) and a raw link (for AI tools). Tables are in the tables folder as CSV files.
+Generated 2026-12-29 16:50. Each file has a GitHub link (for reading in a browser) and a raw link (for AI tools). Tables are in the tables folder as CSV files.
+
+## Answers.md
+
+- Title: Answers
+- Last changed: 2026-12-29 16:47
+- Lines: 129
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Answers.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Answers.md
+
+## _reader.html
+
+- Last changed: 2026-12-29 15:28
+- Lines: 12692
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/_reader.html
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/_reader.html
+
+## 291226 Questions Recap.md
+
+- Title: 291226 Questions Recap
+- Last changed: 2026-12-29 14:59
+- Lines: 119
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/291226%20Questions%20Recap.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/291226%20Questions%20Recap.md
+
+## Terminology.md
+
+- Title: Terminology
+- Last changed: 2026-12-29 09:11
+- Lines: 151
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Terminology.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Terminology.md
+
+## tables/Terminology-table-01.csv
+
+- Table: 2 columns, 10 rows
+- Last changed: 2026-12-29 09:09
+- Lines: 11
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/tables/Terminology-table-01.csv
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/tables/Terminology-table-01.csv
+
+## Gemini questions Group A behavioural.md
+
+- Last changed: 2026-12-28 16:48
+- Lines: 84
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Gemini%20questions%20Group%20A%20behavioural.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Gemini%20questions%20Group%20A%20behavioural.md
+
+## MyQs.md
+
+- Title: MyQs
+- Last changed: 2026-12-28 16:45
+- Lines: 8
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/MyQs.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/MyQs.md
+
+## Proposition ideas.md
+
+- Title: Proposition ideas
+- Last changed: 2026-12-28 16:39
+- Lines: 500
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Proposition%20ideas.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Proposition%20ideas.md
+
+## Role Success Criteria.md
+
+- Title: Role Success Criteria
+- Last changed: 2026-12-28 16:31
+- Lines: 106
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Role%20Success%20Criteria.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Role%20Success%20Criteria.md
+
+## tables/Role Success Criteria-table-02.csv
+
+- Table: 2 columns, 4 rows
+- Last changed: 2026-12-28 16:31
+- Lines: 5
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/tables/Role%20Success%20Criteria-table-02.csv
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/tables/Role%20Success%20Criteria-table-02.csv
+
+## tables/Proposition ideas-table-04.csv
+
+- Table: 2 columns, 6 rows
+- Last changed: 2026-12-28 16:11
+- Lines: 7
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/tables/Proposition%20ideas-table-04.csv
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/tables/Proposition%20ideas-table-04.csv
+
+## tables/Proposition ideas-table-03.csv
+
+- Table: 2 columns, 5 rows
+- Last changed: 2026-12-28 15:55
+- Lines: 6
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/tables/Proposition%20ideas-table-03.csv
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/tables/Proposition%20ideas-table-03.csv
+
+## tables/Role Success Criteria-table-01.csv
+
+- Table: 2 columns, 4 rows
+- Last changed: 2026-12-28 15:50
+- Lines: 5
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/tables/Role%20Success%20Criteria-table-01.csv
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/tables/Role%20Success%20Criteria-table-01.csv
+
+## tables/Proposition ideas-table-02.csv
+
+- Table: 2 columns, 5 rows
+- Last changed: 2026-12-28 14:36
+- Lines: 6
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/tables/Proposition%20ideas-table-02.csv
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/tables/Proposition%20ideas-table-02.csv
+
+## AI.md
+
+- Last changed: 2026-12-28 14:32
+- Lines: 264
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/AI.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/AI.md
+
+## tables/AI-table-02.csv
+
+- Table: 2 columns, 4 rows
+- Last changed: 2026-12-28 14:32
+- Lines: 5
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/tables/AI-table-02.csv
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/tables/AI-table-02.csv
+
+## LHH goals and planning.md
+
+- Title: LHH
+- Last changed: 2026-12-28 14:10
+- Lines: 994
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/LHH%20goals%20and%20planning.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/LHH%20goals%20and%20planning.md
+
+## push.log
+
+- Last changed: 2026-12-28 13:42
+- Lines: 452
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.log
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.log
+
+## INDEX.md
+
+- Title: Project index
+- Last changed: 2026-12-28 13:42
+- Lines: 686
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/INDEX.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/INDEX.md
 
 ## 00-STATUS.md
 
@@ -9,36 +157,6 @@ Generated 2026-12-28 13:42. Each file has a GitHub link (for reading in a browse
 - Lines: 286
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/00-STATUS.md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/00-STATUS.md
-
-## AI.md
-
-- Last changed: 2026-12-28 13:38
-- Lines: 245
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/AI.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/AI.md
-
-## push.log
-
-- Last changed: 2026-12-28 13:30
-- Lines: 406
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.log
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.log
-
-## INDEX.md
-
-- Title: Project index
-- Last changed: 2026-12-28 13:30
-- Lines: 686
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/INDEX.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/INDEX.md
-
-## Role Success Criteria.md
-
-- Title: Role Success Criteria
-- Last changed: 2026-12-28 12:51
-- Lines: 26
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Role%20Success%20Criteria.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Role%20Success%20Criteria.md
 
 ## Build, Buy, Partner.md
 
@@ -63,14 +181,6 @@ Generated 2026-12-28 13:42. Each file has a GitHub link (for reading in a browse
 - Lines: 11
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/tables/AI-table-01.csv
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/tables/AI-table-01.csv
-
-## LHH goals and planning.md
-
-- Title: LHH
-- Last changed: 2026-12-28 12:36
-- Lines: 965
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/LHH%20goals%20and%20planning.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/LHH%20goals%20and%20planning.md
 
 ## LHH & Adecco.md
 
@@ -109,13 +219,6 @@ Generated 2026-12-28 13:42. Each file has a GitHub link (for reading in a browse
 - Lines: 742
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Interview%20preparation%20pack%20(older%20copy%2024%20Dec).md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Interview%20preparation%20pack%20(older%20copy%2024%20Dec).md
-
-## _reader.html
-
-- Last changed: 2026-12-27 22:38
-- Lines: 9842
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/_reader.html
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/_reader.html
 
 ## New Text Document.txt
 
@@ -568,27 +671,12 @@ Generated 2026-12-28 13:42. Each file has a GitHub link (for reading in a browse
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Mock-up%20answers%20(questions%20doc).md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Mock-up%20answers%20(questions%20doc).md
 
-## Proposition ideas.md
-
-- Title: Proposition ideas
-- Last changed: 2026-12-27 18:16
-- Lines: 86
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Proposition%20ideas.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Proposition%20ideas.md
-
 ## LHHPMQS.md
 
 - Last changed: 2026-12-27 09:38
 - Lines: 308
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/LHHPMQS.md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/LHHPMQS.md
-
-## Gemini questions Group A behavioural.md
-
-- Last changed: 2026-12-25 15:03
-- Lines: 45
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Gemini%20questions%20Group%20A%20behavioural.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Gemini%20questions%20Group%20A%20behavioural.md
 
 ## Perplexity questions motivation and fit.md
 

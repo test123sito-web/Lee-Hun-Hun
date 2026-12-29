@@ -1,0 +1,129 @@
+# Answers
+
+## 2026-12-29 09:51:41
+
+* App: brave.exe
+* Window: Improving interview communication and terminology - Claude - Brave
+* URL: https://claude.ai/chat/0b699ef3-6ea0-3a01-8cd0-d13f8fb43d13
+
+stakeholder answer, your facts)
+
+I started by identifying the conflicting priorities across 13 stakeholders, 10 internal and 3 external, and the owner of each conflict. I then met each owner to understand their underlying needs. Having worked across marketing, sales, and engineering at my previous company gave me the context to translate between teams and find common ground. We resolved the key trade-offs and completed 19 tasks in 25 days, which unlocked the integration with Amazon Business and millions of pounds in transaction volume.
+
+## 2026-12-29 12:56:40
+
+* App: brave.exe
+* Window: 👉 LHH AI Product Innovation Fit Assessment – Qwen - Brave
+* URL: https://chat.qwen.ai/c/a51a44c8-736c-441e-a487-a27792e4e9b2#bk-pos-1798546185535
+
+this is my current version for story 1
+
+founding nirbuy meant validate a dual sided platform concept with little engineering budget
+My goal was to prove problem solution fit and commercial viability before committing to a costly build
+
+So after the inital research, i conducted interviews with both sides, secures early adopters and built low fidelity prototypes to simulate the user journey and understand their core friction point
+
+Once the workflow was validated i iterated to a functional MVP focusing strictly on the features that drove value
+
+With this approach I led nirbuy to achieve a 75% pilot to paid conversion rate in the first year proving the concept was not just desirable but commercially viable
+
+## 2026-12-29 13:21:52
+
+* App: brave.exe
+* Window: Improving interview communication and terminology - Claude - Brave
+* URL: https://claude.ai/chat/0b699ef3-6ea0-3a01-8cd0-d13f8fb43d13?artifact=d4b11cc1-543f-4421-84e1-7856aef086df
+
+TN
+
+Situation: At Tungsten Network, we were at risk of missing a hard deadline for  integration between Henkel, Sanofi, and Amazon Business.
+Task:my goal was to Unblock 13 stakeholders, including VPs and external client teams,  who had competing incentives and conflicting priorities.
+
+I first mapped the critical dependencies and identified the owner of each bottleneck. I then ran targeted alignment sessions with each owner, working out the underlying need behind each position and turning the conflicts into trade-offs everyone could accept
+here my experience at nearby early stage when I worked across sales marketing and engineering made a huge difference)
+
+I gave leadership a weekly view of the critical path so we could make trade-off decisions early
+
+Result: We successfully delivered 19 key tasks in just 25 days, completing the compliant integration on time and unlocking millions of pounds in new transaction volume.
+
+## 2026-12-29 14:10:25
+
+* App: brave.exe
+* Window: 👉 LHH AI Product Innovation Fit Assessment – Qwen - Brave
+* URL: https://chat.qwen.ai/c/a51a44c8-736c-441e-a487-a27792e4e9b2#bk-pos-1798546185535
+
+failed bet story
+
+At Nirbuy, many users came through search and left without registering. We needed registrations to learn about our users, so I approved a community ranking feature that let users bookmark favourite locations, and committed three months of engineering time to it. After launch, registrations didn't grow enough to justify the cost. In hindsight, I should have tested a smaller version first, such as a simple save option, and set a registration target before committing the engineering time. The lesson I took is to break large initiatives into small tests that generate evidence early.
+
+or
+"At Nirbuy, we had high search traffic, but users exhibited strict transactional intent—they found what they needed and left without registering. To capture user data, I championed a complex community ranking feature and committed three months of engineering time to it.
+After launch, registrations flatlined, and user feedback showed the feature was too complex for their needs.
+In hindsight, I should have applied iterative de-risking: testing a low-fidelity version, like a simple 'save' button, against a clear registration target before committing heavy engineering resources. The lesson I took is to break large bets into small, evidence-generating tests to validate user behavior before we build."
+
+## 2026-12-29 14:38:12
+
+* App: brave.exe
+* Window: 👉 LHH AI Product Innovation Fit Assessment – Qwen - Brave
+* URL: https://chat.qwen.ai/c/a51a44c8-736c-441e-a487-a27792e4e9b2#bk-what-do-you-think-of-this-rede-1798554982657
+
+REDESIGN OF ANSWER 4
+
+I validate willingness to pay by looking for behavioural commitment, not stated interest. Customers often call an idea great to be polite, but that doesn't show they'll spend money. At Nirbuy, early pilot users gave us their time, which was a useful first signal. To test willingness to pay properly, we ran A/B tests on the support and service levels we could offer, comparing how each group behaved and what each cost to serve. Which gave us a clear basis for pricing decisions, not just a positive reaction to the idea.
+
+## 2026-12-29 16:19:00
+
+* App: brave.exe
+* Window: Finalise Interview Questions - Brave
+* URL: https://chatgpt.com/c/6b33c9dc-c270-83eb-b957-4e151aa7fb31
+
+Answer lower-cost AI-native proposition design \[changes from GPT]
+I'd start by deciding who the lower-cost offer is for, because it only works if the buyer and the candidate both have a reason to choose it. I'd treat SMEs, individuals and employers with limited outplacement budgets as hypotheses and test which has the strongest combination of need, budget, urgency and market attractiveness, \[including how accessible each segment is and whether we can serve it profitably.]
+
+Then I'd map the Career Studio journey to separate what AI can deliver with light oversight from what needs a coach, so the lower-cost version keeps the outcome that matters: candidates getting interviews and roles.
+
+I'd validate it with behaviour, not opinion: interviews with buyers and candidates, then a small paid pilot testing two or three packages and price points. Cost to serve per candidate would decide whether a price works.
+
+To protect the premium services, I'd define clear fences on scope, delivery model and buyer, and monitor whether premium clients trade down. Against free AI assistants, the differentiation has to be outcomes and accountability: a structured journey, human escalation, and measured results.
+
+I'd agree success measures up front, such as interviews, placements, willingness to pay and cost to serve against thresholds. \[I'd also monitor AI recommendation quality and whether human intervention is happening at the right points, to ensure that reducing costs doesn't compromise candidate outcomes.] If the pilot meets them, I'd scale. If engagement is strong but outcomes are weak, I'd diagnose before adding features. If neither works, I'd stop.
+
+
+## 2026-12-29 16:32:48
+- App: brave.exe
+- Window: Finalise Interview Questions - Brave
+- URL: https://chatgpt.com/c/6b33c9dc-c270-83eb-b957-4e151aa7fb31
+
+first 30/60/90 days," 
+"how would you structure your first 90 days," and it supports "scale, pivot or stop," "evidence that a pilot is ready to scale," and "how you'd run experiments with the designer and partner."
+
+In the first 30 days, I'd focus on listening and mapping. I'd learn the existing Career Studio and the wider LHH offer, the users and buyers, and the assumptions the team already holds, and review the data and pilot results already available. I'd meet the designer, development partner and Head of AI Products to understand their responsibilities and constraints, and agree on shared outcomes and how we'd make decisions. In days 31 to 60, I'd run discovery with candidates, buyers and coaches, prioritise two or three opportunities, and identify the highest-risk assumptions in each. For the one we choose, I'd write a clear hypothesis, the success measures and the stop criteria, then build a prototype or test and put it in front of real users. In days 61 to 90, I'd run or prepare a focused pilot and judge the evidence against the criteria we set, particularly candidate outcomes, willingness to pay and cost to serve. I'd bring a stage-gate recommendation to leadership: scale, adapt or stop, with the reasoning written down and the team aligned on what we learned.
+
+## 2026-12-29 16:47:12
+- App: brave.exe
+- Window: Finalise Interview Questions - Brave
+- URL: https://chatgpt.com/c/6b33c9dc-c270-83eb-b957-4e151aa7fb31
+
+AI reliability, evaluation and governance (top-7 #8 and Tier 1 #8)
+1. How would you ensure an AI product is reliable, safe and trustworthy?
+2. How would you prevent hallucinations in an AI career assistant?
+3. How would you protect sensitive candidate information?
+4. How would you test an AI product before launching or scaling it?
+5. How would you identify and mitigate bias in AI recommendations?
+6. What would you do if an AI feature produced biased or incorrect advice during a pilot?
+7. What would you do if the Head of AI Products raised privacy or reliability concerns just before launch?
+It also partially answers:
+- How would you design human-in-the-loop controls?
+- How would you establish AI acceptance criteria?
+- How would you manage disagreement with a technical stakeholder?
+- How would you monitor AI quality after launch?
+
+
+I'd treat AI reliability as a gate, not a final check. Before a pilot scales, I'd define a test set that reflects real candidate situations, set thresholds for accuracy, groundedness and harmful errors, and have expert coaches review a sample of outputs. I'd check whether recommendations differ by career stage, sector or background in ways they shouldn't, and run regression tests whenever the model, prompts or data change.
+
+For sensitive data, I'd minimise what the system collects, set clear limits on what it can use, how long it's kept, and who can access it, and work with legal to meet the requirements in each market. For hallucinations, I'd ground recommendations in approved sources and test that the advice is actually supported by them. Low-confidence or high-stakes outputs would go to a human.
+
+If a recommendation turned out to be biased or wrong in a pilot, I'd pause the affected feature, make sure candidates could get corrected guidance from a coach, and find the root cause in the data, prompt or model before we resumed. If the Head of AI Products raised privacy or hallucination concerns just before launch, I'd treat them as launch criteria and delay if they weren't met.
+
+
+Specific market regulations:
+For sensitive data, I'd apply data minimisation and set clear boundaries on what candidate information the system can use, how long it's stored, and who can access it. I'd work with the legal team to ensure the product meets the relevant requirements in each market, including UK GDPR, EU GDPR and the EU AI Act, as well as applicable US federal and state privacy and AI regulations.

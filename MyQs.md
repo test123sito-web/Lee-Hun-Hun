@@ -1,0 +1,8 @@
+# MyQs
+
+## 2026-12-28 16:45:38
+- App: brave.exe
+- Window: Product teardown (2) - Brave
+- URL: https://chatgpt.com/c/6b3284fd-3bc0-83eb-a778-81fddc427993
+
+Let's say that we decide not to proceed with this initiative. What will happen to the person owning this role?

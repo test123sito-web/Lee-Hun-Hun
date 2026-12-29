@@ -404,3 +404,49 @@ SerializationVersion: 1.1.0.1
 -- Refreshing table copies
 WARNING: One or more headers were not specified. Default names starting with "H" have been used in place of any missing headers.
 -- Building index
+-- git add
+warning: in the working copy of '00-STATUS.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'AI.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'push.log', LF will be replaced by CRLF the next time Git touches it
+
+-- git commit
+[main cb01183] update 2026-12-28 13:42
+ 4 files changed, 109 insertions(+), 39 deletions(-)
+-- git push
+Enumerating objects: 11, done.
+Counting objects: 100% (11/11), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (6/6), done.
+Writing objects: 100% (6/6), 2.36 KiB | 1.18 MiB/s, done.
+Total 6 (delta 5), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (5/5), completed with 5 local objects.
+To https://github.com/test123sito-web/Lee-Hun-Hun.git
+   f131a27..cb01183  main -> main
+== Result: OK
+== Push finished 2026-12-28 13:42:55
+**********************
+Windows PowerShell transcript end
+End time: 20261228134255
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261229165040
+Username: LAPTOP-KTT1KVE3\ax_jo
+RunAs User: LAPTOP-KTT1KVE3\ax_jo
+Configuration Name: 
+Machine: LAPTOP-KTT1KVE3 (Microsoft Windows NT 10.0.26300.0)
+Host Application: powershell -NoProfile -ExecutionPolicy Bypass -File C:\Interview\notes\push.ps1
+Process ID: 3488
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+== Push started 2026-12-29 16:50:41
+-- Refreshing table copies
+WARNING: One or more headers were not specified. Default names starting with "H" have been used in place of any missing headers.
+-- Building index

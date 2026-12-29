@@ -243,3 +243,22 @@ The strongest demonstration will be your ability to answer:
 3. How would you ensure reliability, privacy and responsible AI?
 4. How would you measure the success of an AI product?
 5. How would you develop, validate and launch an AI-native proposition?
+
+## 2026-12-28 14:32:14
+- App: brave.exe
+- Window: Send remaining material (1) - Brave
+- URL: https://chatgpt.com/c/6b3259eb-3d04-83eb-a19f-ee2e6fc720a5#bk-pos-1798468323625
+- Table: [tables/AI-table-02.csv](tables/AI-table-02.csv) (edit it in the table page)
+
+You need to define what makes a case appropriate for human intervention.
+
+Consider four criteria:
+
+<!-- table: tables/AI-table-02.csv -->
+| Criterion | Example |
+| --- | --- |
+| Complexity | A candidate changing careers or industries |
+| Emotional sensitivity | Someone experiencing significant distress |
+| Risk | Advice involving sensitive employment or legal circumstances |
+| AI confidence and reliability | The system cannot provide a sufficiently grounded answer |
+<!-- /table -->
