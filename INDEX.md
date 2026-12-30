@@ -5,10 +5,25 @@ Generated 2026-12-30 13:48. Each file has a GitHub link (for reading in a browse
 ## Answers.md
 
 - Title: Answers
-- Last changed: 2026-12-30 12:27
-- Lines: 218
+- Last changed: 2026-12-30 13:48
+- Lines: 208
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Answers.md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Answers.md
+
+## push.log
+
+- Last changed: 2026-12-30 13:48
+- Lines: 743
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.log
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.log
+
+## INDEX.md
+
+- Title: Project index
+- Last changed: 2026-12-30 13:48
+- Lines: 805
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/INDEX.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/INDEX.md
 
 ## Interview preparation pack.md
 
@@ -25,21 +40,6 @@ Generated 2026-12-30 13:48. Each file has a GitHub link (for reading in a browse
 - Lines: 6
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/tables/Answers-table-01.csv
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/tables/Answers-table-01.csv
-
-## push.log
-
-- Last changed: 2026-12-29 17:38
-- Lines: 696
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.log
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.log
-
-## INDEX.md
-
-- Title: Project index
-- Last changed: 2026-12-29 17:38
-- Lines: 797
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/INDEX.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/INDEX.md
 
 ## Role Success Criteria.md
 

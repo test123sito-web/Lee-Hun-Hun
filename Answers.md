@@ -1,15 +1,5 @@
 # Answers
 
-## 2026-12-29 09:51:41
-
-* App: brave.exe
-* Window: Improving interview communication and terminology - Claude - Brave
-* URL: https://claude.ai/chat/0b699ef3-6ea0-3a01-8cd0-d13f8fb43d13
-
-stakeholder answer, your facts)
-
-I started by identifying the conflicting priorities across 13 stakeholders, 10 internal and 3 external, and the owner of each conflict. I then met each owner to understand their underlying needs. Having worked across marketing, sales, and engineering at my previous company gave me the context to translate between teams and find common ground. We resolved the key trade-offs and completed 19 tasks in 25 days, which unlocked the integration with Amazon Business and millions of pounds in transaction volume.
-
 ## 2026-12-29 12:56:40
 
 * App: brave.exe
