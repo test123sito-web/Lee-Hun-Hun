@@ -45,6 +45,9 @@ I gave leadership a weekly view of the critical path so we could make trade-off 
 
 Result: We successfully delivered 19 key tasks in just 25 days, completing the compliant integration on time and unlocking millions of pounds in new transaction volume.
 
+Shorter:
+At Tungsten Network, we were at risk of missing a hard deadline to integrate Henkel and Sanofi with Amazon Business. My goal was to unblock 13 stakeholders, including VPs and external client teams, whose priorities conflicted. I mapped the critical dependencies and identified the owner of each bottleneck, then ran alignment sessions with each one to understand the need behind their position and turn conflicts into trade-offs everyone could accept. We delivered 19 tasks within 25 days, completed the compliant integration on time, unlocking millions of pounds in new transaction volume.
+
 ## 2026-12-29 14:10:25
 
 * App: brave.exe
@@ -55,7 +58,12 @@ failed bet story
 
 At Nirbuy, many users came through search and left without registering. We needed registrations to learn about our users, so I approved a community ranking feature that let users bookmark favourite locations, and committed three months of engineering time to it. After launch, registrations didn't grow enough to justify the cost. In hindsight, I should have tested a smaller version first, such as a simple save option, and set a registration target before committing the engineering time. The lesson I took is to break large initiatives into small tests that generate evidence early.
 
-or
+or middle ground between simple and complex
+At Nirbuy, we had high search traffic, but users found what they needed and left without registering. To capture user data, I championed a complex community ranking feature and committed three months of engineering time to it.
+After launch, registrations didn't grow enough to justify the cost. user feedback showed the feature was too complex for their needs.
+In hindsight, I should have tested a smaller version first and set a registration target before committing the engineering. The lesson I took is to run small, cheap tests that give evidence before committing to big builds.
+
+or the best but complex:
 "At Nirbuy, we had high search traffic, but users exhibited strict transactional intent—they found what they needed and left without registering. To capture user data, I championed a complex community ranking feature and committed three months of engineering time to it.
 After launch, registrations flatlined, and user feedback showed the feature was too complex for their needs.
 In hindsight, I should have applied iterative de-risking: testing a low-fidelity version, like a simple 'save' button, against a clear registration target before committing heavy engineering resources. The lesson I took is to break large bets into small, evidence-generating tests to validate user behavior before we build."
@@ -151,3 +159,60 @@ I'd start by mapping the candidate journey step by step and sorting each task by
 I'd also set escalation triggers before launch: signs of distress, a high-stakes decision, repeated uncertainty from the AI, or a candidate asking for a person. Those triggers matter more than the default split, because the handover has to happen before someone is left without help.
 
 I wouldn't assume more automation is better. I'd test it by comparing candidate outcomes and satisfaction between AI-led and human-supported approaches for suitable tasks, while monitoring whether candidates feel unsupported, not just whether the task was completed. If the AI-led approach performs as well against our quality and outcome criteria, we'd expand it; if not, we'd keep the coach involved.
+
+## 2026-12-29 18:11:21
+- App: brave.exe
+- Window: Finalise Interview Questions - Brave
+- URL: https://chatgpt.com/c/6b33c9dc-c270-83eb-b957-4e151aa7fb31
+
+Success Measures
+
+I'd measure success across four areas, with thresholds agreed before the pilot starts.
+
+First, AI quality: are recommendations accurate and supported by evidence, and are candidates escalated to a human when appropriate?
+
+Second, candidate outcomes: are people making measurable progress towards interviews and employment, and do they feel more confident?
+
+Third, demand and viability: will buyers pay, and can we deliver the service at a cost per successful outcome that works?
+
+Fourth, the service model: is the balance between AI and coaching producing the right results at each step?
+
+I'd separate leading indicators, such as pilot conversion and task completion, from lagging ones, like employment outcomes and margin.
+
+I wouldn't treat engagement as success on its own. High usage with poor outcomes is a warning sign. We'd only scale once candidate outcomes, AI quality and commercial viability meet the agreed thresholds.
+
+## 2026-12-29 18:11:35
+- App: brave.exe
+- Window: Finalise Interview Questions - Brave
+- URL: https://chatgpt.com/c/6b33c9dc-c270-83eb-b957-4e151aa7fb31
+- Table: [tables/Answers-table-01.csv](tables/Answers-table-01.csv) (edit it in the table page)
+
+One distinction worth remembering: cost per candidate measures efficiency; cost per successful outcome measures efficiency relative to impact. Both matter.
+
+<!-- table: tables/Answers-table-01.csv -->
+| Metric | What it tells you |
+| --- | --- |
+| Pilot-to-paid conversion | Whether buyers see enough value to pay |
+| Cost per candidate | Cost efficiency of delivery |
+| Cost per successful outcome | Cost relative to the value delivered |
+| Coaching hours per candidate | How much human support the model requires |
+| Gross margin | Whether the proposition is commercially sustainable |
+<!-- /table -->
+
+## 2026-12-29 18:52:06
+- App: brave.exe
+- Window: Finalise Interview Questions (1) - Brave
+- URL: https://chatgpt.com/c/6b33f989-35a8-83eb-97f8-fca7c9a5b618
+
+Why LHH and why me 
+
+
+There are three reasons this role is the right next step for me.
+1. The Business Opportunity: I believe career transition will become increasingly important as AI reshapes the job market. Many people will need to adapt their skills and reposition themselves for new opportunities. I love the idea of being at the forefront of supporting that transition, through a proposition that combines the best of human expertise with the efficiency and scalability of AI.
+2. The Role and My Experience: The role offers end-to-end ownership, from customer discovery and experimentation through to commercial validation and launch. That's closely aligned with what I've done at Nirbuy: building a proposition from zero, developing and testing pilots, and achieving 75% pilot-to-paid conversion.
+3. Why LHH: LHH combines the scale of the Adecco Group, a global leader in workforce solutions, with an award-winning innovation environment and a strong position in Career Transition. I’m excited by the opportunity to contribute to that innovation.
+alternative
+3. Why LHH: What particularly attracts me is that LHH is already the global leader in Career Transition, but it's also actively innovating. Its Career Studio AI innovations are already helping candidates secure new roles 32 days faster, and its digital coaching business is growing strongly. I find that combination of established expertise and demonstrated innovation particularly exciting. The opportunity to build on that foundation, and take career transition into new markets with a more accessible AI-native proposition, is what makes LHH especially attractive to me.
+
+(it leans on this evidence: check
+https://www.adeccogroup.com/-/media/Project/Adecco-Group/AdeccoGroup/Investors/The-Adecco-Group-Factsheet-2025.pdf

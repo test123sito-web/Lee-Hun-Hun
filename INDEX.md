@@ -1,6 +1,45 @@
 ﻿# Project index
 
-Generated 2026-12-29 17:38. Each file has a GitHub link (for reading in a browser) and a raw link (for AI tools). Tables are in the tables folder as CSV files.
+Generated 2026-12-30 13:48. Each file has a GitHub link (for reading in a browser) and a raw link (for AI tools). Tables are in the tables folder as CSV files.
+
+## Answers.md
+
+- Title: Answers
+- Last changed: 2026-12-30 12:27
+- Lines: 218
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Answers.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Answers.md
+
+## Interview preparation pack.md
+
+- Title: Interview Preparation Pack: LHH Hiring Manager Interview
+- Last changed: 2026-12-30 08:14
+- Lines: 344
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Interview%20preparation%20pack.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Interview%20preparation%20pack.md
+
+## tables/Answers-table-01.csv
+
+- Table: 2 columns, 5 rows
+- Last changed: 2026-12-29 18:11
+- Lines: 6
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/tables/Answers-table-01.csv
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/tables/Answers-table-01.csv
+
+## push.log
+
+- Last changed: 2026-12-29 17:38
+- Lines: 696
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.log
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.log
+
+## INDEX.md
+
+- Title: Project index
+- Last changed: 2026-12-29 17:38
+- Lines: 797
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/INDEX.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/INDEX.md
 
 ## Role Success Criteria.md
 
@@ -17,21 +56,6 @@ Generated 2026-12-29 17:38. Each file has a GitHub link (for reading in a browse
 - Lines: 6
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/tables/Role%20Success%20Criteria-table-03.csv
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/tables/Role%20Success%20Criteria-table-03.csv
-
-## push.log
-
-- Last changed: 2026-12-29 17:20
-- Lines: 651
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.log
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.log
-
-## INDEX.md
-
-- Title: Project index
-- Last changed: 2026-12-29 17:20
-- Lines: 789
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/INDEX.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/INDEX.md
 
 ## 291226 Questions Recap.md
 
@@ -55,14 +79,6 @@ Generated 2026-12-29 17:38. Each file has a GitHub link (for reading in a browse
 - Lines: 12847
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/_reader.html
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/_reader.html
-
-## Answers.md
-
-- Title: Answers
-- Last changed: 2026-12-29 17:13
-- Lines: 153
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Answers.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Answers.md
 
 ## .gitignore
 
@@ -219,14 +235,6 @@ Generated 2026-12-29 17:38. Each file has a GitHub link (for reading in a browse
 - Lines: 41
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.ps1
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.ps1
-
-## Interview preparation pack.md
-
-- Title: Interview Preparation Pack: LHH Hiring Manager Interview
-- Last changed: 2026-12-27 22:44
-- Lines: 332
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Interview%20preparation%20pack.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Interview%20preparation%20pack.md
 
 ## Interview preparation pack (older copy 24 Dec).md
 

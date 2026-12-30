@@ -330,3 +330,15 @@ Urgency: 1 is most urgent. Importance: 1 is most important. Effort: xs, s, m, l.
 - [ ] Decide what to wear (can be done 24 hours in advance)
 - [ ] Test the platform and link on 4 January
 - [ ] Choose one follow-up option; send the note within 24 hours
+
+## 2026-12-30 08:14:25
+- App: AutoHotkey64.exe
+- Window: Quick Note 📌
+
+1) I would look for those terms that would help me across the full interview. 
+Look at the questions and answers. 
+What terms i needed the most?
+2) Get each question answered by AI (using my experience if missing) already shaped to be used.  (save time in writing)
+3) start delivering those and see if they fit you
+4) Change what you dont feel yours
+5) Deliver it again
