@@ -1,13 +1,28 @@
 ﻿# Project index
 
-Generated 2026-12-31 08:24. Each file has a GitHub link (for reading in a browser) and a raw link (for AI tools). Tables are in the tables folder as CSV files.
+Generated 2026-12-31 09:03. Each file has a GitHub link (for reading in a browser) and a raw link (for AI tools). Tables are in the tables folder as CSV files.
 
 ## Action plan and deliverables roadmap.md
 
-- Last changed: 2026-12-31 08:24
-- Lines: 18
+- Last changed: 2026-12-31 09:03
+- Lines: 71
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Action%20plan%20and%20deliverables%20roadmap.md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Action%20plan%20and%20deliverables%20roadmap.md
+
+## push.log
+
+- Last changed: 2026-12-31 08:24
+- Lines: 837
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.log
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.log
+
+## INDEX.md
+
+- Title: Project index
+- Last changed: 2026-12-31 08:24
+- Lines: 819
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/INDEX.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/INDEX.md
 
 ## 291226 Questions Recap.md
 
@@ -39,21 +54,6 @@ Generated 2026-12-31 08:24. Each file has a GitHub link (for reading in a browse
 - Lines: 208
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Answers.md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Answers.md
-
-## push.log
-
-- Last changed: 2026-12-30 13:48
-- Lines: 787
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.log
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.log
-
-## INDEX.md
-
-- Title: Project index
-- Last changed: 2026-12-30 13:48
-- Lines: 805
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/INDEX.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/INDEX.md
 
 ## Interview preparation pack.md
 
