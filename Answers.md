@@ -36,7 +36,7 @@ I gave leadership a weekly view of the critical path so we could make trade-off 
 Result: We successfully delivered 19 key tasks in just 25 days, completing the compliant integration on time and unlocking millions of pounds in new transaction volume.
 
 Shorter:
-At Tungsten Network, we were at risk of missing a hard deadline to integrate Henkel and Sanofi with Amazon Business. My goal was to unblock 13 stakeholders, including VPs and external client teams, whose priorities conflicted. I mapped the critical dependencies and identified the owner of each bottleneck, then ran alignment sessions with each one to understand the need behind their position and turn conflicts into trade-offs everyone could accept. We delivered 19 tasks within 25 days, completed the compliant integration on time, unlocking millions of pounds in new transaction volume.
+At Tungsten Network, we were at risk of missing a hard deadline to integrate Henkel, Sanofi and Amazon Business. My goal was to unblock 13 stakeholders, including VPs and external client teams, whose incentives and priorities conflicted. I mapped the critical dependencies and identified the owner of each bottleneck, then ran alignment sessions with each one to understand the need behind their position and turn the conflicts into trade-offs everyone could accept. We delivered 19 tasks within 25 days, completed the compliant integration on time, and unlocked millions of pounds in transaction volume.
 
 ## 2026-12-29 14:10:25
 

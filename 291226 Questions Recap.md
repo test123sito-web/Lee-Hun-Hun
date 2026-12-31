@@ -165,3 +165,13 @@ Here are the scores, using Tier 1 = 5, Tier 2 = 3, Tier 3 = 1 (Source 3's Priori
 | 34 | Bias in AI outputs | – | 1 | – | 1 |
 | 35 | Using proprietary LHH data | 1 | – | – | 1 |
 <!-- /table -->
+
+## 2026-12-31 08:19:51
+- App: AutoHotkey64.exe
+- Window: Quick Note 📌
+
+Missing question 
+on transparency (tn on pilots? risk. what about nirbuy clients?)
+on resilience
+pivoting a project (the failed one but i need to add pivoting
+on buy, build etc
