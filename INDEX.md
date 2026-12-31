@@ -1,6 +1,44 @@
 ﻿# Project index
 
-Generated 2026-12-31 12:21. Each file has a GitHub link (for reading in a browser) and a raw link (for AI tools). Tables are in the tables folder as CSV files.
+Generated 2026-12-31 17:52. Each file has a GitHub link (for reading in a browser) and a raw link (for AI tools). Tables are in the tables folder as CSV files.
+
+## Answers.md
+
+- Title: Answers
+- Last changed: 2026-12-31 17:43
+- Lines: 252
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Answers.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Answers.md
+
+## _reader.html
+
+- Last changed: 2026-12-31 13:38
+- Lines: 13993
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/_reader.html
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/_reader.html
+
+## Product Teardown Taking time.md
+
+- Title: Product Teardown Taking time
+- Last changed: 2026-12-31 12:54
+- Lines: 32
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Product%20Teardown%20Taking%20time.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Product%20Teardown%20Taking%20time.md
+
+## push.log
+
+- Last changed: 2026-12-31 12:22
+- Lines: 979
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.log
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.log
+
+## INDEX.md
+
+- Title: Project index
+- Last changed: 2026-12-31 12:21
+- Lines: 850
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/INDEX.md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/INDEX.md
 
 ## ClassicStarStories.md
 
@@ -48,21 +86,6 @@ Generated 2026-12-31 12:21. Each file has a GitHub link (for reading in a browse
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/tables/Evidence%20bank-table-01.csv
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/tables/Evidence%20bank-table-01.csv
 
-## push.log
-
-- Last changed: 2026-12-31 09:23
-- Lines: 928
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/push.log
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/push.log
-
-## INDEX.md
-
-- Title: Project index
-- Last changed: 2026-12-31 09:23
-- Lines: 819
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/INDEX.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/INDEX.md
-
 ## Action plan and deliverables roadmap.md
 
 - Last changed: 2026-12-31 09:22
@@ -78,13 +101,6 @@ Generated 2026-12-31 12:21. Each file has a GitHub link (for reading in a browse
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Pitch.md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Pitch.md
 
-## _reader.html
-
-- Last changed: 2026-12-31 09:06
-- Lines: 13238
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/_reader.html
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/_reader.html
-
 ## 291226 Questions Recap.md
 
 - Title: 291226 Questions Recap
@@ -92,14 +108,6 @@ Generated 2026-12-31 12:21. Each file has a GitHub link (for reading in a browse
 - Lines: 177
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/291226%20Questions%20Recap.md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/291226%20Questions%20Recap.md
-
-## Answers.md
-
-- Title: Answers
-- Last changed: 2026-12-30 14:33
-- Lines: 208
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Answers.md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Answers.md
 
 ## Interview preparation pack.md
 
@@ -739,14 +747,6 @@ Generated 2026-12-31 12:21. Each file has a GitHub link (for reading in a browse
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Consolidated_Interview_Questions.docx
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Consolidated_Interview_Questions.docx
 
-## Mock-up answers (questions doc).md
-
-- Title: Mock-up answers (questions doc)
-- Last changed: 2026-12-27 18:16
-- Lines: 77
-- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Mock-up%20answers%20(questions%20doc).md
-- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Mock-up%20answers%20(questions%20doc).md
-
 ## Capture methods table.md
 
 - Title: Capture methods table
@@ -754,6 +754,14 @@ Generated 2026-12-31 12:21. Each file has a GitHub link (for reading in a browse
 - Lines: 22
 - GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Capture%20methods%20table.md
 - Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Capture%20methods%20table.md
+
+## Mock-up answers (questions doc).md
+
+- Title: Mock-up answers (questions doc)
+- Last changed: 2026-12-27 18:16
+- Lines: 77
+- GitHub: https://github.com/test123sito-web/Lee-Hun-Hun/blob/main/Mock-up%20answers%20(questions%20doc).md
+- Raw: https://raw.githubusercontent.com/test123sito-web/Lee-Hun-Hun/main/Mock-up%20answers%20(questions%20doc).md
 
 ## LHHPMQS.md
 

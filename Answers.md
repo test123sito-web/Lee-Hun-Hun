@@ -206,3 +206,47 @@ alternative
 
 (it leans on this evidence: check
 https://www.adeccogroup.com/-/media/Project/Adecco-Group/AdeccoGroup/Investors/The-Adecco-Group-Factsheet-2025.pdf
+
+## 2026-12-31 17:42:48
+- App: brave.exe
+- Window: Improving interview communication and terminology - Claude - Brave
+- URL: https://claude.ai/chat/0b699ef3-6ea0-3a01-8cd0-d13f8fb43d13#bk-ill-inspect-the-uploaded-work-1798721027244
+
+1. AI reliability, evaluation and governance
+
+Spoken answer (about 100 words)
+
+I'd treat AI reliability as a gate, not a final check. Before a pilot scales, I'd build a test set from real candidate situations, set thresholds for accuracy, groundedness and harmful errors, and have expert coaches review a sample of outputs. I'd check for bias across candidate groups. Sensitive data would be minimised and access-restricted, with legal checking each market's rules. Anything low-confidence or high-stakes goes to a human. If serious concerns came up before launch, I'd treat them as launch criteria and delay until they were resolved.
+
+Follow-up notes
+
+Test set: built from real or realistic candidate situations, covering routine and difficult cases. Refresh it when the model, prompts or data change.
+Thresholds: set before the pilot. Track accuracy, groundedness (is the advice supported by approved sources?) and harmful errors separately. Don't average them.
+Coach review: coaches check a sample against their judgement. Record disagreements; they're the most useful signal.
+Bias check: compare recommendations across career stage, sector and background, looking for differences that shouldn't exist.
+Regression testing: rerun the test set after any change to the model, prompts, retrieval sources or data.
+Data: collect only what the feature needs, set retention limits, restrict access by role. Check against UK GDPR, EU GDPR, the EU AI Act and applicable US federal and state rules, with legal in each market.
+Hallucinations: ground recommendations in approved sources and test that each claim is supported. If it isn't, don't show it.
+Escalation triggers: distress, high-stakes decisions, repeated AI uncertainty, or a candidate asking for a person.
+If a recommendation is biased or wrong in a pilot: pause the affected feature, give affected candidates corrected guidance from a coach, find the root cause (data, prompt or model), add a test that would catch it, then resume.
+If privacy or hallucination concerns come up just before launch: agree the specific conditions to proceed, assess the risk myself, and delay if the conditions aren't met.
+Ownership: decisions have a clear owner and shared evidence, so everyone can see why a launch goes ahead or waits.
+2. Lower-cost AI-native proposition
+
+Spoken answer (about 90 words)
+
+I'd start with who the lower-cost offer is for, because both the buyer and the candidate need a reason to choose it. I'd test SMEs, individuals and budget-constrained employers as hypotheses and pick the segment with the best mix of need, budget and profitable delivery. I'd split the Career Studio journey into what AI can run with light oversight and what needs a coach. I'd validate it with a small paid pilot of two or three packages, letting cost to serve decide the price. Premium services stay protected by clear scope limits.
+
+Follow-up notes
+
+Segment choice: score each segment on need (urgency), budget (who pays and how much), accessibility (can we reach them efficiently?) and economics (can we serve them profitably?). Pick one first, say why, and name what would make you choose another.
+Buyer versus user: the buyer may want speed and cost control; the candidate needs outcomes and trust. Name the conflict and how you'd resolve it. Check who pays in LHH's model before stating it.
+AI-led versus coach-led: repeatable, lower-risk tasks (CV formatting, job-search planning, interview practice) can be AI-led with quality checks. Judgement and emotional tasks (interpreting a difficult offer, handling redundancy, deciding on a lower-paid role) stay coach-led, with AI supporting preparation.
+Paid pilot: two or three packages at different price points, with success measures and stop criteria agreed beforehand.
+Cost to serve: cost per candidate, coaching hours per candidate, and cost per successful outcome (an interview or a role, not just usage). A price works only if the margin holds at that cost.
+Protecting premium services: define scope, delivery model and buyer, and watch for premium clients trading down.
+Differentiation from free AI assistants: outcomes and accountability, not features. Structured journeys, human escalation, measured results.
+Success measures: interviews, placements, willingness to pay and cost to serve, all against thresholds set in advance. Then decide: scale, pivot or stop.
+If engagement is high but outcomes are weak: diagnose before adding features. Find where candidates stop, talk to a sample of them, and test one change at the biggest drop point.
+If customers like it but won't pay: check the buyer and budget owner, test packaging and price, and revisit cost to serve before assuming the idea is wrong.
+If neither works: stop, and record why, so the next team doesn't repeat the test.
