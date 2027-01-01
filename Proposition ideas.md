@@ -498,3 +498,24 @@ I would use customer interviews and commercial experiments to validate these opt
 Conclusion: I would diagnose the purchasing barrier first, then adjust pricing, segment or proposition according to the evidence. The objective is not simply to generate interest, but to establish a proposition that customers value enough to purchase and that LHH can deliver sustainably.
 
 Framework: Diagnose → Test → Decide.
+
+## 2027-01-01 09:06:18
+- App: brave.exe
+- Window: Explain Technical Answers - Brave
+- URL: https://chatgpt.com/c/6b376b1d-cf74-83eb-9e5c-93edd32ad593
+
+Possible product structure
+
+AI-led basic package
+- CV formatting
+- Job-search planning
+- Interview practice
+- Skills-gap identification
+- AI career recommendations
+Premium package
+
+Everything in the basic package, plus:
+- Personal coach
+- Complex career decisions
+- Redundancy support
+- Personalised human guidance
